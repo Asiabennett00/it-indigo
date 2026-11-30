@@ -1,0 +1,396 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Written Skills | Asia Bennett</title>
+
+    <style>
+        :root {
+            --cream: #f8f4ed;
+            --tan: #d9c5ad;
+            --brown: #594337;
+            --eggplant: #48283f;
+            --paper: #fffcf7;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--cream);
+            color: var(--brown);
+            font-family: Arial, sans-serif;
+            line-height: 1.85;
+        }
+
+        .page {
+            max-width: 1120px;
+            margin: auto;
+            padding: 0 6%;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 30px 0;
+            border-bottom: 1px solid var(--tan);
+            gap: 20px;
+        }
+
+        .brand {
+            font-family: Georgia, serif;
+            font-size: 23px;
+            color: var(--eggplant);
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        nav a {
+            color: var(--brown);
+            text-decoration: none;
+            font-size: 12px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        nav a:hover, nav a.active {
+            color: var(--eggplant);
+            border-bottom: 1px solid var(--eggplant);
+        }
+
+        main {
+            padding: 60px 0;
+        }
+
+        .eyebrow {
+            font-size: 11px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            font-family: Georgia, serif;
+            font-size: clamp(45px, 7vw, 76px);
+            font-weight: normal;
+            color: var(--eggplant);
+            line-height: 1.1;
+            margin: 15px 0;
+        }
+
+        .subtitle {
+            font-family: Georgia, serif;
+            font-style: italic;
+            font-size: 18px;
+            margin-bottom: 40px;
+        }
+
+        .writing-samples {
+            display: grid;
+            gap: 30px;
+        }
+
+        .sample {
+            background: var(--paper);
+            border: 1px solid var(--tan);
+            padding: clamp(25px, 5vw, 50px);
+        }
+
+        .sample-number {
+            font-size: 11px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .rule {
+            width: 45px;
+            height: 3px;
+            background: var(--eggplant);
+            margin: 20px 0;
+        }
+
+        h2 {
+            font-family: Georgia, serif;
+            font-size: clamp(26px, 4vw, 38px);
+            font-weight: normal;
+            color: var(--eggplant);
+            line-height: 1.3;
+            margin: 15px 0;
+        }
+
+        .details {
+            font-size: 13px;
+            font-style: italic;
+        }
+
+        .sample p {
+            font-size: 16px;
+            margin-bottom: 25px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 25px 0;
+        }
+
+        .skill {
+            background: #e9ddce;
+            padding: 6px 14px;
+            font-size: 12px;
+        }
+
+        .button {
+            display: inline-block;
+            background: var(--eggplant);
+            color: var(--cream);
+            text-decoration: none;
+            padding: 12px 24px;
+            font-size: 13px;
+            border: 1px solid var(--eggplant);
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: var(--brown);
+            border-color: var(--brown);
+        }
+
+        footer {
+            border-top: 1px solid var(--tan);
+            padding: 25px 0;
+            text-align: center;
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 18px;
+            }
+
+            nav {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            nav a {
+                font-size: 11px;
+            }
+
+            main {
+                padding: 35px 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="page">
+
+        <!-- Navigation -->
+
+        <header>
+
+            <span class="brand">Asia Bennett</span>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="resume.html">Resume</a>
+    <a href="cover-letter.html">Cover Letter</a>
+    <a href="written-skills.html">Written Skills</a>
+    <a href="soft-skills.html">Soft Skills</a>
+</nav>
+
+        </header>
+
+        <main>
+
+            <!-- Page Introduction -->
+
+            <span class="eyebrow">
+                A Collection of My Work
+            </span>
+
+            <h1>Written Skills.</h1>
+
+            <p class="subtitle">
+                Exploring ideas, expressing perspectives,
+                and finding meaning through writing.
+            </p>
+
+            <div class="writing-samples">
+
+                <!-- Writing Sample One -->
+
+                <article class="sample">
+
+                    <span class="sample-number">
+                        01 / Reflective Writing
+                    </span>
+
+                    <div class="rule"></div>
+
+                    <h2>Art Teaching Philosophy</h2>
+
+                    <div class="details">
+                        Educational Philosophy &middot; 2 Pages
+                    </div>
+
+                    <p>
+                        This piece explores my personal
+                        philosophy of art education,
+                        emphasizing creativity, self-expression,
+                        inclusion, and student growth. I
+                        discuss the importance of creating
+                        a supportive classroom environment
+                        where students can develop confidence,
+                        empathy, critical thinking, and
+                        problem-solving skills.
+                    </p>
+
+                    <p>
+                        This example demonstrates my ability
+                        to communicate personal beliefs
+                        professionally, organize ideas into
+                        cohesive paragraphs, and use reflective
+                        writing to explain meaningful
+                        educational concepts. It also showcases
+                        my ability to connect personal values
+                        with practical approaches to teaching
+                        and learning.
+                    </p>
+
+                    <div class="skills">
+
+                        <span class="skill">
+                            Reflective Writing
+                        </span>
+
+                        <span class="skill">
+                            Organization
+                        </span>
+
+                        <span class="skill">
+                            Personal Expression
+                        </span>
+
+                        <span class="skill">
+                            Professional Communication
+                        </span>
+
+                    </div>
+
+                    <a href="writing-1/art-teaching-philosophy.pdf"
+                       class="button"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        View Writing Sample (PDF) &#8599;
+                    </a>
+
+                </article>
+
+                <!-- Writing Sample Two -->
+
+                <article class="sample">
+
+                    <span class="sample-number">
+                        02 / Academic Research
+                    </span>
+
+                    <div class="rule"></div>
+
+                    <h2>
+                        Triadic Symbolism and Sacred Geometry:
+                        Leonardo da Vinci's Last Supper
+                    </h2>
+
+                    <div class="details">
+                        World Art Survey II &middot;
+                        November 18, 2025 &middot; 8 Pages
+                    </div>
+
+                    <p>
+                        This academic research paper,
+                        written for my World Art Survey II
+                        course, examines how Leonardo da Vinci
+                        uses geometric composition, groups
+                        of three, and mathematical proportions
+                        in The Last Supper to communicate
+                        Christian theological beliefs.
+                    </p>
+
+                    <p>
+                        This example demonstrates my ability
+                        to develop a clear thesis, conduct
+                        academic research, incorporate scholarly
+                        sources, analyze visual evidence,
+                        and construct a persuasive argument.
+                        The paper also includes footnotes,
+                        a bibliography, and supporting images,
+                        showcasing my ability to present
+                        detailed research in an organized
+                        academic format.
+                    </p>
+
+                    <div class="skills">
+
+                        <span class="skill">
+                            Academic Research
+                        </span>
+
+                        <span class="skill">
+                            Critical Thinking
+                        </span>
+
+                        <span class="skill">
+                            Analytical Writing
+                        </span>
+
+                        <span class="skill">
+                            Visual Analysis
+                        </span>
+
+                        <span class="skill">
+                            Scholarly Citations
+                        </span>
+
+                    </div>
+
+                    <a href="writing-2/last-supper-research.pdf"
+                       class="button"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        View Writing Sample (PDF) &#8599;
+                    </a>
+
+                </article>
+
+            </div>
+
+        </main>
+
+        <!-- Footer -->
+
+        <footer>
+            Asia Bennett &copy; 2026
+            &middot; Personal Portfolio
+        </footer>
+
+    </div>
+
+</body>
+</html>

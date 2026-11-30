@@ -1,0 +1,554 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume | Asia Bennett</title>
+
+    <style>
+        :root {
+            --cream: #f8f4ed;
+            --tan: #d9c5ad;
+            --brown: #594337;
+            --eggplant: #48283f;
+            --light-tan: #e9ddce;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--cream);
+            color: var(--brown);
+            font-family: Arial, sans-serif;
+            line-height: 1.8;
+        }
+
+        .page {
+            padding: 0 6%;
+            max-width: 1120px;
+            margin: auto;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 30px 0;
+            border-bottom: 1px solid var(--tan);
+        }
+
+        .brand {
+            font-family: Georgia, serif;
+            font-size: 23px;
+            color: var(--eggplant);
+        }
+
+        nav a {
+            color: var(--brown);
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        nav a:hover, nav a.active {
+            color: var(--eggplant);
+            border-bottom: 1px solid var(--eggplant);
+            padding-bottom: 5px;
+        }
+
+        main {
+            padding: 60px 0;
+        }
+
+        .eyebrow {
+            font-size: 11px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            font-family: Georgia, serif;
+            font-size: clamp(45px, 7vw, 76px);
+            font-weight: normal;
+            color: var(--eggplant);
+            line-height: 1.1;
+            margin: 15px 0;
+        }
+
+        h2 {
+            font-family: Georgia, serif;
+            font-weight: normal;
+            font-size: 30px;
+            color: var(--eggplant);
+            margin-bottom: 15px;
+        }
+
+        h3 {
+            font-size: 17px;
+            margin-bottom: 5px;
+        }
+
+        p {
+            margin-top: 8px;
+        }
+
+        a {
+            color: var(--eggplant);
+        }
+
+        .downloads {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin: 30px 0;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 12px 22px;
+            background: var(--eggplant);
+            color: var(--cream);
+            text-decoration: none;
+            font-size: 13px;
+            border: 1px solid var(--eggplant);
+            transition: 0.3s;
+        }
+
+        .button-outline {
+            background: transparent;
+            color: var(--eggplant);
+        }
+
+        .button:hover {
+            background: var(--brown);
+            color: var(--cream);
+        }
+
+        section {
+            border-top: 1px solid var(--tan);
+            padding: 25px 0;
+        }
+
+        .details {
+            font-size: 14px;
+            margin-top: 0;
+            font-style: italic;
+        }
+
+        .experience {
+            margin-bottom: 30px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill {
+            background: var(--light-tan);
+            padding: 7px 15px;
+            font-size: 13px;
+        }
+
+        footer {
+            border-top: 1px solid var(--tan);
+            padding: 25px 0;
+            text-align: center;
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 12px;
+            }
+
+            main {
+                padding: 35px 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="page">
+
+        <!-- Navigation -->
+
+        <header>
+            <span class="brand">Asia Bennett</span>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="resume.html">Resume</a>
+    <a href="cover-letter.html">Cover Letter</a>
+    <a href="written-skills.html">Written Skills</a>
+    <a href="soft-skills.html">Soft Skills</a>
+</nav>
+        </header>
+
+        <!-- Schema.org Microdata -->
+
+        <main itemscope itemtype="https://schema.org/Person">
+
+            <span class="eyebrow">
+                Education &amp; Experience
+            </span>
+
+            <h1>My Resume.</h1>
+
+            <p itemprop="name">Asia Bennett</p>
+
+            <p>
+                <a itemprop="email"
+                   href="mailto:asiabennett06@gmail.com">
+                    asiabennett06@gmail.com
+                </a>
+            </p>
+
+            <!-- Downloadable Resume Files -->
+
+            <div class="downloads">
+
+                <a href="resume.pdf"
+                   class="button" download>
+                    Download PDF
+                </a>
+
+                <a href="resume.docx"
+                   class="button button-outline" download>
+                    Download Word
+                </a>
+
+            </div>
+
+            <!-- Professional Summary -->
+
+            <section>
+
+                <h2>Professional Summary</h2>
+
+                <p itemprop="description">
+                    Motivated Psychology student with a minor
+                    in Information Technology and experience
+                    in children's ministry, youth development,
+                    and leadership. Skilled in project
+                    management, budgeting, team evaluation,
+                    planning, and program execution.
+                    Passionate about serving others and
+                    creating positive environments for
+                    children and youth.
+                </p>
+
+            </section>
+
+            <!-- Education -->
+
+            <section>
+
+                <h2>Education</h2>
+
+                <h3>
+                    University of Arkansas at Little Rock
+                </h3>
+
+                <p class="details">Little Rock, Arkansas</p>
+
+                <p>
+                    Bachelor's Degree in Psychology
+                    (In Progress)<br>
+                    Minor: Information Technology
+                </p>
+
+                <div itemprop="alumniOf"
+                     itemscope
+                     itemtype="https://schema.org/HighSchool">
+
+                    <h3 itemprop="name">
+                        Watson Chapel High School
+                    </h3>
+
+                </div>
+
+                <p class="details">Pine Bluff, Arkansas</p>
+
+                <p>High School Diploma — May 2024</p>
+
+            </section>
+
+            <!-- Professional Experience -->
+
+            <section>
+
+                <h2>Professional Experience</h2>
+
+                <div class="experience">
+
+                    <h3>Children's Director</h3>
+
+                    <p class="details">
+                        First Baptist Church of Maumelle<br>
+                        April 5, 2026 – October 7, 2026
+                    </p>
+
+                    <ul>
+                        <li>
+                            Coordinated children's programs,
+                            activities, and ministry initiatives.
+                        </li>
+
+                        <li>
+                            Managed project planning, budgeting,
+                            and program execution to support
+                            successful events.
+                        </li>
+
+                        <li>
+                            Evaluated team performance and
+                            supported effective teamwork
+                            and leadership.
+                        </li>
+                    </ul>
+
+                </div>
+
+                <div class="experience">
+
+                    <h3>CHASSE Ambassador</h3>
+
+                    <p class="details">
+                        August 2025 – May 2026
+                    </p>
+
+                    <ul>
+                        <li>
+                            Represented and supported CHASSE
+                            initiatives while engaging with
+                            students and the campus community.
+                        </li>
+
+                        <li>
+                            Developed communication,
+                            leadership, teamwork, and
+                            event-support skills.
+                        </li>
+                    </ul>
+
+                </div>
+
+                <div class="experience">
+
+                    <h3>Assistant Teacher</h3>
+
+                    <p class="details">
+                        Arkansas Baptist Children and
+                        Family Ministries – Explorer Academy<br>
+                        May 2025 – August 2025
+                    </p>
+
+                    <ul>
+                        <li>
+                            Assisted lead teachers with
+                            classroom instruction and
+                            supervision of children ages 1–5.
+                        </li>
+
+                        <li>
+                            Supported educational activities
+                            and maintained a positive
+                            learning environment.
+                        </li>
+
+                        <li>
+                            Encouraged student engagement
+                            and development.
+                        </li>
+                    </ul>
+
+                </div>
+
+                <div class="experience">
+
+                    <h3>Youth Ministry Intern</h3>
+
+                    <p class="details">
+                        Second Baptist Jacksonville<br>
+                        June 2025 – August 2025
+                    </p>
+
+                    <ul>
+                        <li>
+                            Assisted with youth programs
+                            and activities.
+                        </li>
+
+                        <li>
+                            Helped organize events and
+                            supported youth development
+                            initiatives.
+                        </li>
+                    </ul>
+
+                </div>
+
+                <div class="experience">
+
+                    <h3>Hair Stylist</h3>
+
+                    <p class="details">Self-Employed</p>
+
+                    <ul>
+                        <li>
+                            Provided hairstyling and braiding
+                            services while maintaining strong
+                            customer relationships.
+                        </li>
+
+                        <li>
+                            Demonstrated attention to detail
+                            and creativity.
+                        </li>
+
+                        <li>
+                            Delivered excellent customer
+                            service and client satisfaction.
+                        </li>
+                    </ul>
+
+                </div>
+
+            </section>
+
+            <!-- Certifications -->
+
+            <section>
+
+                <h2>Certifications</h2>
+
+                <ul>
+                    <li>CPR Certified</li>
+                    <li>Paraprofessional Certification</li>
+                </ul>
+
+            </section>
+
+            <!-- Professional Skills -->
+
+            <section>
+
+                <h2>Skills</h2>
+
+                <div class="skills">
+
+                    <span class="skill" itemprop="knowsAbout">
+                        Drawing &amp; Creative Arts
+                    </span>
+
+                    <span class="skill" itemprop="knowsAbout">
+                        Hairstyling &amp; Braiding
+                    </span>
+
+                    <span class="skill" itemprop="knowsAbout">
+                        Communication
+                    </span>
+
+                    <span class="skill" itemprop="knowsAbout">
+                        Customer Service
+                    </span>
+
+                    <span class="skill" itemprop="knowsAbout">
+                        Adaptability
+                    </span>
+
+                    <span class="skill" itemprop="knowsAbout">
+                        Leadership &amp; Teamwork
+                    </span>
+
+                    <span class="skill" itemprop="knowsAbout">
+                        Planning
+                    </span>
+
+                    <span class="skill" itemprop="knowsAbout">
+                        Project Management
+                    </span>
+
+                    <span class="skill" itemprop="knowsAbout">
+                        Budgeting
+                    </span>
+
+                </div>
+
+            </section>
+
+            <!-- Volunteer Experience -->
+
+            <section>
+
+                <h2>Volunteer Experience</h2>
+
+                <h3>Campus Garden</h3>
+                <p class="details">September 2024</p>
+
+                <h3>Arkansas Food Bank</h3>
+                <p class="details">February 2025</p>
+
+                <h3>Beach Reach</h3>
+                <p class="details">March 2025</p>
+
+            </section>
+
+            <!-- Awards and Recognition -->
+
+            <section>
+
+                <h2>Awards &amp; Recognition</h2>
+
+                <ul>
+                    <li>
+                        <span itemprop="award">
+                            Homecoming Queen
+                        </span>
+                        — October 2023
+                    </li>
+
+                    <li>
+                        <span itemprop="award">
+                            Margaret Spearman Award, Debutante
+                        </span>
+                        — December 2023
+                    </li>
+
+                    <li itemprop="award">
+                        Chancellor Leadership Scholar
+                    </li>
+                </ul>
+
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+
+        <footer>
+            Asia Bennett &copy; 2026
+            &middot; Personal Portfolio
+        </footer>
+
+    </div>
+
+</body>
+</html>

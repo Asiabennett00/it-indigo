@@ -1,0 +1,411 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Soft Skills | Asia Bennett</title>
+
+    <style>
+        :root {
+            --cream: #f8f4ed;
+            --tan: #d9c5ad;
+            --brown: #594337;
+            --eggplant: #48283f;
+            --paper: #fffcf7;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--cream);
+            color: var(--brown);
+            font-family: Arial, sans-serif;
+            line-height: 1.85;
+        }
+
+        .page {
+            max-width: 1120px;
+            margin: auto;
+            padding: 0 6%;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 30px 0;
+            border-bottom: 1px solid var(--tan);
+            gap: 20px;
+        }
+
+        .brand {
+            font-family: Georgia, serif;
+            font-size: 23px;
+            color: var(--eggplant);
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        nav a {
+            color: var(--brown);
+            text-decoration: none;
+            font-size: 12px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        nav a:hover, nav a.active {
+            color: var(--eggplant);
+            border-bottom: 1px solid var(--eggplant);
+        }
+
+        main {
+            padding: 60px 0;
+        }
+
+        .eyebrow {
+            font-size: 11px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            font-family: Georgia, serif;
+            font-size: clamp(45px, 7vw, 76px);
+            font-weight: normal;
+            color: var(--eggplant);
+            line-height: 1.1;
+            margin: 15px 0;
+        }
+
+        .subtitle {
+            font-family: Georgia, serif;
+            font-style: italic;
+            font-size: 18px;
+            margin-bottom: 40px;
+        }
+
+        .soft-skills {
+            display: grid;
+            gap: 30px;
+        }
+
+        .sample {
+            background: var(--paper);
+            border: 1px solid var(--tan);
+            padding: clamp(25px, 5vw, 50px);
+        }
+
+        .sample-number {
+            font-size: 11px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .rule {
+            width: 45px;
+            height: 3px;
+            background: var(--eggplant);
+            margin: 20px 0;
+        }
+
+        h2 {
+            font-family: Georgia, serif;
+            font-size: clamp(26px, 4vw, 38px);
+            font-weight: normal;
+            color: var(--eggplant);
+            line-height: 1.3;
+            margin: 15px 0;
+        }
+
+        .details {
+            font-size: 13px;
+            font-style: italic;
+        }
+
+        .sample p {
+            font-size: 16px;
+            margin-bottom: 25px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 25px 0;
+        }
+
+        .skill {
+            background: #e9ddce;
+            padding: 6px 14px;
+            font-size: 12px;
+        }
+
+        .button {
+            display: inline-block;
+            background: var(--eggplant);
+            color: var(--cream);
+            text-decoration: none;
+            padding: 12px 24px;
+            font-size: 13px;
+            border: 1px solid var(--eggplant);
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: var(--brown);
+            border-color: var(--brown);
+        }
+
+        footer {
+            border-top: 1px solid var(--tan);
+            padding: 25px 0;
+            text-align: center;
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 18px;
+            }
+
+            nav {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            nav a {
+                font-size: 11px;
+            }
+
+            main {
+                padding: 35px 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="page">
+
+        <!-- Navigation -->
+
+        <header>
+
+            <span class="brand">Asia Bennett</span>
+
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="resume.html">Resume</a>
+                <a href="cover-letter.html">Cover Letter</a>
+                <a href="written-skills.html">Written Skills</a>
+
+                <a href="soft-skills.html"
+                   class="active"
+                   aria-current="page">
+                    Soft Skills
+                </a>
+            </nav>
+
+        </header>
+
+        <main>
+
+            <!-- Page Introduction -->
+
+            <span class="eyebrow">
+                Beyond Technical Ability
+            </span>
+
+            <h1>Soft Skills.</h1>
+
+            <p class="subtitle">
+                Connecting people, ideas, and purpose
+                through collaboration.
+            </p>
+
+            <div class="soft-skills">
+
+                <!-- Soft Skills Example One -->
+
+                <article class="sample">
+
+                    <span class="sample-number">
+                        01 / Presentation &amp; Teamwork
+                    </span>
+
+                    <div class="rule"></div>
+
+                    <h2>Buffalo River Getaway</h2>
+
+                    <div class="details">
+                        Indigo Trio &middot;
+                        April 30, 2026 &middot; 15 Slides
+                    </div>
+
+                    <p>
+                        This presentation showcases a
+                        collaborative website development
+                        project completed by my team,
+                        Indigo Trio, for Buffalo River
+                        Getaway. My role involved project
+                        management and content design.
+                        The presentation highlights our
+                        creative process, branding decisions,
+                        website development, and deployment.
+                    </p>
+
+                    <p>
+                        This example demonstrates my ability
+                        to collaborate with others, communicate
+                        complex ideas through visual
+                        presentations, organize information
+                        effectively, and contribute to a
+                        shared project goal. It also reflects
+                        my creativity, adaptability, and
+                        professional communication skills.
+                    </p>
+
+                    <div class="skills">
+
+                        <span class="skill">
+                            Teamwork
+                        </span>
+
+                        <span class="skill">
+                            Communication
+                        </span>
+
+                        <span class="skill">
+                            Presentation Skills
+                        </span>
+
+                        <span class="skill">
+                            Creativity
+                        </span>
+
+                        <span class="skill">
+                            Adaptability
+                        </span>
+
+                        <span class="skill">
+                            Collaboration
+                        </span>
+
+                    </div>
+
+                    <a href="soft-skills-1/buffalo-river-presentation.pdf"
+                       class="button"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        View Presentation (PDF) &#8599;
+                    </a>
+
+                </article>
+
+                <!-- Soft Skills Example Two -->
+
+                <article class="sample">
+
+                    <span class="sample-number">
+                        02 / Project Management
+                    </span>
+
+                    <div class="rule"></div>
+
+                    <h2>Buffalo River Getaway Project Charter</h2>
+
+                    <div class="details">
+                        Indigo Trio &middot;
+                        Project Planning &middot; 7 Pages
+                    </div>
+
+                    <p>
+                        This project charter was developed
+                        collaboratively by my team, Indigo
+                        Trio, to establish a structured plan
+                        for the Buffalo River Getaway website.
+                        The document outlines the client's
+                        needs, project objectives, scope,
+                        requirements, potential risks,
+                        deliverables, and milestone schedule.
+                    </p>
+
+                    <p>
+                        This example demonstrates my ability
+                        to participate in strategic planning,
+                        identify potential challenges,
+                        communicate expectations, and work
+                        collaboratively toward a common
+                        objective. It also highlights my
+                        organizational, critical thinking,
+                        time management, and problem-solving
+                        skills within a professional team
+                        environment.
+                    </p>
+
+                    <div class="skills">
+
+                        <span class="skill">
+                            Project Management
+                        </span>
+
+                        <span class="skill">
+                            Problem-Solving
+                        </span>
+
+                        <span class="skill">
+                            Strategic Planning
+                        </span>
+
+                        <span class="skill">
+                            Time Management
+                        </span>
+
+                        <span class="skill">
+                            Organization
+                        </span>
+
+                        <span class="skill">
+                            Critical Thinking
+                        </span>
+
+                    </div>
+
+                    <a href="soft-skills-2/project-charter.pdf"
+                       class="button"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        View Project Charter (PDF) &#8599;
+                    </a>
+
+                </article>
+
+            </div>
+
+        </main>
+
+        <!-- Footer -->
+
+        <footer>
+            Asia Bennett &copy; 2026
+            &middot; Personal Portfolio
+        </footer>
+
+    </div>
+
+</body>
+</html>

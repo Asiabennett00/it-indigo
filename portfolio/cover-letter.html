@@ -1,0 +1,331 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cover Letter | Asia Bennett</title>
+
+    <style>
+        :root {
+            --cream: #f8f4ed;
+            --tan: #d9c5ad;
+            --brown: #594337;
+            --eggplant: #48283f;
+            --paper: #fffcf7;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--cream);
+            color: var(--brown);
+            font-family: Arial, sans-serif;
+            line-height: 1.85;
+        }
+
+        .page {
+            max-width: 1120px;
+            margin: auto;
+            padding: 0 6%;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 30px 0;
+            border-bottom: 1px solid var(--tan);
+        }
+
+        .brand {
+            font-family: Georgia, serif;
+            font-size: 23px;
+            color: var(--eggplant);
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        nav a {
+            color: var(--brown);
+            text-decoration: none;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        nav a:hover, nav a.active {
+            color: var(--eggplant);
+            border-bottom: 1px solid var(--eggplant);
+        }
+
+        main {
+            padding: 60px 0;
+        }
+
+        .eyebrow {
+            font-size: 11px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            font-family: Georgia, serif;
+            font-weight: normal;
+            font-size: clamp(45px, 7vw, 76px);
+            color: var(--eggplant);
+            line-height: 1.1;
+            margin: 15px 0;
+        }
+
+        .subtitle {
+            font-family: Georgia, serif;
+            font-style: italic;
+            font-size: 18px;
+            margin-bottom: 40px;
+        }
+
+        .letter {
+            background: var(--paper);
+            border: 1px solid var(--tan);
+            padding: clamp(25px, 6vw, 65px);
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        .rule {
+            width: 54px;
+            height: 3px;
+            background: var(--eggplant);
+            margin-bottom: 25px;
+        }
+
+        h2 {
+            font-family: Georgia, serif;
+            font-size: 32px;
+            font-weight: normal;
+            color: var(--eggplant);
+            margin: 0 0 5px;
+        }
+
+        .contact {
+            border-bottom: 1px solid var(--tan);
+            padding-bottom: 25px;
+            margin-bottom: 30px;
+        }
+
+        .contact a {
+            color: var(--brown);
+            text-decoration: none;
+            font-size: 14px;
+            overflow-wrap: anywhere;
+        }
+
+        .contact a:hover {
+            text-decoration: underline;
+        }
+
+        .letter p {
+            font-size: 16px;
+            margin-bottom: 22px;
+        }
+
+        .signature {
+            font-family: Georgia, serif;
+            font-style: italic;
+            font-size: 30px;
+            color: var(--eggplant);
+            margin-top: 10px;
+        }
+
+        footer {
+            border-top: 1px solid var(--tan);
+            padding: 25px 0;
+            text-align: center;
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 18px;
+            }
+
+            nav {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            nav a {
+                font-size: 11px;
+            }
+
+            main {
+                padding: 35px 0;
+            }
+        }
+
+        @media print {
+            header, footer, .introduction {
+                display: none;
+            }
+
+            body {
+                background: white;
+                color: black;
+            }
+
+            .page, main {
+                padding: 0;
+            }
+
+            .letter {
+                border: none;
+                background: white;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="page">
+
+        <!-- Navigation -->
+
+        <header>
+            <span class="brand">Asia Bennett</span>
+
+         <nav>
+    <a href="index.html">Home</a>
+    <a href="resume.html">Resume</a>
+    <a href="cover-letter.html">Cover Letter</a>
+    <a href="written-skills.html">Written Skills</a>
+    <a href="soft-skills.html">Soft Skills</a>
+</nav>
+        </header>
+
+        <main>
+
+            <!-- Page Introduction -->
+
+            <div class="introduction">
+
+                <span class="eyebrow">
+                    A Professional Introduction
+                </span>
+
+                <h1>Cover Letter.</h1>
+
+                <p class="subtitle">
+                    Purpose, passion, and professional growth.
+                </p>
+
+            </div>
+
+            <!-- Cover Letter -->
+
+            <article class="letter">
+
+                <div class="rule"></div>
+
+                <div class="contact">
+
+                    <h2>Asia Bennett</h2>
+
+                    <span class="eyebrow">
+                        Psychology &middot; Information Technology
+                    </span>
+
+                    <p>
+                        <a href="mailto:asiabennett06@gmail.com">
+                            asiabennett06@gmail.com
+                        </a>
+                    </p>
+
+                </div>
+
+                <p>Dear Hiring Manager,</p>
+
+                <p>
+                    I am writing to express my interest in
+                    professional opportunities within your
+                    organization. As a Psychology student at
+                    the University of Arkansas at Little Rock
+                    with a minor in Information Technology,
+                    I am passionate about understanding human
+                    behavior, building meaningful relationships,
+                    and making a positive impact on others.
+                </p>
+
+                <p>
+                    Through my experience as a Children's
+                    Director, CHASSE Ambassador, Assistant
+                    Teacher, and Youth Ministry Intern, I have
+                    developed strong leadership, communication,
+                    organization, and problem-solving skills.
+                    These opportunities have strengthened my
+                    ability to collaborate with diverse groups,
+                    manage responsibilities, plan programs,
+                    and create supportive environments that
+                    encourage growth and development.
+                </p>
+
+                <p>
+                    My educational background in psychology
+                    and information technology provides me
+                    with a unique perspective that combines
+                    interpersonal understanding with technical
+                    knowledge. I value creativity, adaptability,
+                    teamwork, and continuous learning, and I
+                    strive to bring these qualities into every
+                    professional opportunity.
+                </p>
+
+                <p>
+                    I am eager to contribute my skills,
+                    dedication, and enthusiasm to an
+                    organization that values professional
+                    growth and meaningful service. I welcome
+                    the opportunity to further discuss how
+                    my background and abilities could
+                    contribute to your team's success.
+                </p>
+
+                <p>
+                    Thank you for your time and consideration.
+                    I look forward to the opportunity to
+                    connect with you.
+                </p>
+
+                <p>Sincerely,</p>
+
+                <div class="signature">
+                    Asia Bennett
+                </div>
+
+            </article>
+
+        </main>
+
+        <!-- Footer -->
+
+        <footer>
+            Asia Bennett &copy; 2026
+            &middot; Personal Portfolio
+        </footer>
+
+    </div>
+
+</body>
+</html>
