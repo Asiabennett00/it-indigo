@@ -8,8 +8,7 @@
 /* WEBSITE SETTINGS */
 
 const linkedinURL =
-    "https://www.linkedin.com/in/YOUR-PROFILE";
-
+    "https://www.linkedin.com/in/asia-m-bennett-backtothe06";
 const emailAddress =
     "asiabennett06@gmail.com";
 
@@ -77,6 +76,7 @@ if (header) {
                     <a href="database-examples.html">
                         Database Examples
                     </a>
+                    <a href="project-reflection.html">Project Reflection</a>
 
                 </div>
 
@@ -268,4 +268,9 @@ document.querySelectorAll("[data-print]").forEach(button => {
 
     });
 
+});
+document.querySelectorAll("[data-print]").forEach(button => {
+    button.addEventListener("click", () => {
+        window.print();
+    });
 });
