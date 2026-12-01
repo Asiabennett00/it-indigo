@@ -1,256 +1,477 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Professional Portfolio</title>
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
-    <style>
-        :root {
-            --cream: #f8f4ed;
-            --tan: #d9c5ad;
-            --brown: #594337;
-            --eggplant: #48283f;
-        }
+    <meta name="description"
+          content="Asia Bennett's professional portfolio. Psychology student, Information Technology minor, and creative thinker.">
 
-        * {
-            box-sizing: border-box;
-        }
+    <title>Asia Bennett | Professional Portfolio</title>
 
-        body {
-            margin: 0;
-            background: var(--cream);
-            color: var(--brown);
-            font-family: Arial, sans-serif;
-        }
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 
-        header, main, footer {
-            max-width: 1120px;
-            margin: auto;
-        }
-
-        header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 30px 0;
-            border-bottom: 1px solid var(--tan);
-        }
-
-        .brand {
-            font-family: Georgia, serif;
-            color: var(--eggplant);
-            font-size: 23px;
-        }
-
-        .eyebrow {
-            font-size: 11px;
-            letter-spacing: .23em;
-            text-transform: uppercase;
-            font-weight: bold;
-        }
-
-        .page {
-            padding: 0 6%;
-        }
-
-        main {
-            display: grid;
-            grid-template-columns: 0.85fr 1.15fr;
-            align-items: center;
-            gap: clamp(35px, 7vw, 100px);
-            padding: 80px 0;
-        }
-
-        .portrait {
-            margin: 0;
-            padding: 18px;
-            background: var(--tan);
-        }
-
-        .photo {
-            aspect-ratio: 4/5;
-            position: relative;
-            background: #e9ddce;
-            display: grid;
-            place-items: center;
-            overflow: hidden;
-        }
-
-        .placeholder {
-            padding: 24px;
-            text-align: center;
-            font-family: Georgia, serif;
-            font-style: italic;
-        }
-
-        .photo img {
-            position: absolute;
-            inset: 0;
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-
-        figcaption {
-            padding: 17px 0 2px;
-            text-align: center;
-        }
-
-        h1 {
-            font-family: Georgia, 'Times New Roman', serif;
-            font-weight: normal;
-            color: var(--eggplant);
-            font-size: clamp(44px, 6vw, 82px);
-            line-height: 1.02;
-            letter-spacing: -.045em;
-            margin: 20px 0 25px;
-        }
-
-        h2 {
-            font-family: Georgia, serif;
-            font-size: 25px;
-            font-weight: normal;
-            color: var(--eggplant);
-            margin: 25px 0 12px;
-        }
-
-        p {
-            font-size: 16px;
-            line-height: 1.85;
-        }
-
-        .rule {
-            width: 54px;
-            height: 3px;
-            background: var(--eggplant);
-            margin: 30px 0;
-        }
-
-        footer {
-            border-top: 1px solid var(--tan);
-            padding: 24px 0 36px;
-            display: flex;
-            justify-content: space-between;
-            gap: 16px;
-        }
-        nav a {
-    color: var(--brown);
-    text-decoration: none;
-    margin-left: 25px;
-    font-size: 13px;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-}
-
-nav a:hover {
-    color: var(--eggplant);
-    border-bottom: 1px solid var(--eggplant);
-    padding-bottom: 5px;
-}
-
-        /* Mobile-friendly layout */
-        @media (max-width: 700px) {
-            main {
-                grid-template-columns: 1fr;
-                padding: 38px 0;
-                gap: 35px;
-            }
-
-            .portrait {
-                max-width: 380px;
-                width: 100%;
-                margin: auto;
-            }
-
-            header {
-                padding: 22px 0;
-            }
-
-            footer {
-                flex-wrap: wrap;
-            }
-        }
-    </style>
 </head>
 
-<body>
-    <div class="page">
+<body class="home-page">
 
-        <!-- Header -->
-       <header>
-    <span class="brand">Asia Bennett</span>
+<div class="page">
 
-<nav>
-    <a href="index.html">Home</a>
-    <a href="resume.html">Resume</a>
-    <a href="cover-letter.html">Cover Letter</a>
-    <a href="written-skills.html">Written Skills</a>
-    <a href="soft-skills.html">Soft Skills</a>
-</nav>
-</header>
+    <!-- SHARED NAVIGATION -->
 
-        <!-- Main Content -->
-        <main>
+    <header id="site-header"></header>
 
-            <!-- Professional Selfie -->
-            <figure class="portrait">
-                <div class="photo">
-                    <span class="placeholder">
-                        Your professional portrait
-                    </span>
+    <main>
 
-                    <img src="selfie.jpg"
-                         alt="My professional headshot"
-                         onerror="this.style.display='none'">
-                </div>
+        <!-- HERO -->
 
-                <figcaption class="eyebrow">
-                    Learning &middot; Creating &middot; Growing
-                </figcaption>
-            </figure>
+        <section class="hero" aria-labelledby="hero-title">
 
-            <!-- Elevator Pitch -->
-            <section aria-labelledby="intro">
+            <div class="hero-copy">
 
                 <span class="eyebrow">
-                    A little introduction
+                    Psychology / Technology / Creativity
                 </span>
 
-                <h1 id="intro">
-                    Hello, I'm<br>
-                    Asia Bennett.
+                <h1 id="hero-title">
+                    Driven by<br>
+                    <em>curiosity.</em><br>
+                    Led by purpose.
                 </h1>
 
                 <div class="rule"></div>
 
-                <h2>About me</h2>
+                <p>
+                    Exploring the intersection of human
+                    behavior, creativity, technology,
+                    and meaningful connection.
+                </p>
+
+                <a href="#selected-work" class="button">
+                    Discover my work
+                    <span aria-hidden="true">&#8595;</span>
+                </a>
+
+            </div>
+
+            <figure class="portrait">
+
+                <div class="portrait-frame">
+
+                    <div class="photo">
+
+                        <span class="placeholder">
+                            Professional Portrait
+                        </span>
+
+                        <img src="selfie.jpg"
+                             alt="Professional portrait of Asia Bennett"
+                             data-fallback>
+
+                    </div>
+
+                </div>
+
+                <figcaption>
+                    01 &mdash; The person behind the work
+                </figcaption>
+
+            </figure>
+
+        </section>
+
+
+        <!-- STATEMENT BANNER -->
+
+        <div class="statement-banner">
+
+            <span>Curiosity</span>
+            <span class="star" aria-hidden="true">&#10023;</span>
+
+            <span>Creativity</span>
+            <span class="star" aria-hidden="true">&#10023;</span>
+
+            <span>Connection</span>
+            <span class="star" aria-hidden="true">&#10023;</span>
+
+            <span>Purpose</span>
+
+        </div>
+
+
+        <!-- ABOUT ME -->
+
+        <section class="about" aria-labelledby="about-title">
+
+            <div>
+
+                <span class="eyebrow">
+                    01 / A little about me
+                </span>
+
+                <h2 id="about-title">
+                    More than<br>
+                    <em>one discipline.</em>
+                </h2>
+
+                <div class="rule"></div>
+
+                <div class="signature">
+                    Asia Bennett
+                </div>
+
+            </div>
+
+            <div class="about-copy">
 
                 <p>
-                    I am a college student with an IT minor.
-                    I enjoy developing new skills, working with
-                    others, and overcoming challenges.
+                    Hello, I'm Asia! I am a Psychology student
+                    at the University of Arkansas at Little Rock
+                    with a minor in Information Technology.
+                    I am passionate about understanding people,
+                    developing meaningful relationships, and
+                    exploring creative approaches to problem-solving.
                 </p>
 
                 <p>
-                    My goal is to build a successful career
+                    My academic and professional experiences
+                    have allowed me to develop skills in
+                    communication, leadership, collaboration,
+                    digital design, and technology.
+                    I enjoy learning new things, working with
+                    others, and embracing opportunities for growth.
+                </p>
+
+                <p>
+                    My goal is to build a meaningful career
                     where I can apply my knowledge, contribute
-                    to meaningful projects, and continue growing
-                    professionally. This portfolio showcases my
-                    skills, accomplishments, and dedication to
-                    personal and professional development.
+                    to purposeful projects, and positively impact
+                    the people and communities around me.
                 </p>
 
-            </section>
-        </main>
+            </div>
 
-        <!-- Footer -->
-        <footer class="eyebrow">
-            <span>[Asia Bennett] &copy; 2026</span>
-            <span>Personal &amp; Professional Development</span>
-        </footer>
+        </section>
 
-    </div>
+
+        <!-- SELECTED WORK -->
+
+        <section class="work"
+                 id="selected-work"
+                 aria-labelledby="work-title">
+
+            <div class="section-label">
+
+                <span class="eyebrow">
+                    02 / Selected Work
+                </span>
+
+                <span class="eyebrow">
+                    2026 Collection
+                </span>
+
+            </div>
+
+            <h2 class="work-heading" id="work-title">
+                The <em>Work.</em>
+            </h2>
+
+            <p class="work-intro">
+                A collection of ideas, experiences, and
+                projects that reflect the way I think,
+                create, and connect.
+            </p>
+
+
+            <!-- WRITING AND LEADERSHIP -->
+
+            <div class="editorial-grid">
+
+                <article class="editorial-card">
+
+                    <a href="written-skills.html"
+                       class="project-visual writing-visual"
+                       aria-label="View written skills">
+
+                        <span class="visual-number">FIG. 01</span>
+
+                        <span class="visual-word">
+                            Expression.
+                        </span>
+
+                        <span class="visual-caption">
+                            Ideas into words
+                        </span>
+
+                        <img src="writing-preview.jpg"
+                             alt="Preview of written communication projects"
+                             loading="lazy"
+                             data-fallback>
+
+                    </a>
+
+                    <span class="eyebrow">
+                        01 &mdash; Expression
+                    </span>
+
+                    <h3>The Written Word.</h3>
+
+                    <p>
+                        Exploring ideas through research,
+                        reflection, critical thinking,
+                        and thoughtful communication.
+                    </p>
+
+                    <a href="written-skills.html"
+                       class="text-link">
+                        View written skills
+                        <span class="arrow">&#8599;</span>
+                    </a>
+
+                </article>
+
+
+                <article class="editorial-card">
+
+                    <a href="soft-skills.html"
+                       class="project-visual leadership-visual"
+                       aria-label="View soft skills">
+
+                        <span class="visual-number">FIG. 02</span>
+
+                        <span class="visual-word">
+                            Connection.
+                        </span>
+
+                        <span class="visual-caption">
+                            Better together
+                        </span>
+
+                        <img src="leadership-preview.jpg"
+                             alt="Preview of leadership and collaborative projects"
+                             loading="lazy"
+                             data-fallback>
+
+                    </a>
+
+                    <span class="eyebrow">
+                        02 &mdash; Connection
+                    </span>
+
+                    <h3>Working Together.</h3>
+
+                    <p>
+                        Demonstrating leadership, collaboration,
+                        project management, and the importance
+                        of meaningful relationships.
+                    </p>
+
+                    <a href="soft-skills.html"
+                       class="text-link">
+                        View soft skills
+                        <span class="arrow">&#8599;</span>
+                    </a>
+
+                </article>
+
+            </div>
+
+
+            <!-- WEB DEVELOPMENT -->
+
+            <article class="feature">
+
+                <a href="web-examples.html"
+                   class="web-visual"
+                   aria-label="View web development projects">
+
+                    <div class="browser" aria-hidden="true">
+
+                        <div class="browser-top">
+                            <span class="browser-dot"></span>
+                            <span class="browser-dot"></span>
+                            <span class="browser-dot"></span>
+                        </div>
+
+                        <div class="browser-content">
+                            <span>Design / Development</span>
+                            <h3>Create.</h3>
+                            <span>Ideas made digital.</span>
+                        </div>
+
+                    </div>
+
+                    <img src="web-preview.jpg"
+                         alt="Preview of my web development projects"
+                         loading="lazy"
+                         data-fallback>
+
+                </a>
+
+                <div class="feature-copy">
+
+                    <span class="eyebrow">
+                        03 &mdash; Creation
+                    </span>
+
+                    <h3>
+                        Digital<br>
+                        <em>Experiences.</em>
+                    </h3>
+
+                    <p>
+                        Where creative direction meets
+                        functional web development.
+                        A collection of websites that
+                        demonstrate my understanding of
+                        design, structure, and digital
+                        communication.
+                    </p>
+
+                    <a href="web-examples.html"
+                       class="text-link">
+                        View web examples
+                        <span class="arrow">&#8599;</span>
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- PROGRAMMING AND DATABASE -->
+
+            <article class="technical">
+
+                <span class="eyebrow">
+                    04 &mdash; Innovation
+                </span>
+
+                <h3>
+                    Beyond the <em>Surface.</em>
+                </h3>
+
+                <p>
+                    Exploring the logic, structure,
+                    and technology behind everyday
+                    digital experiences through
+                    programming, problem-solving,
+                    and data management.
+                </p>
+
+                <a href="programming-examples.html"
+                   class="technical-link">
+
+                    <div>
+
+                        <strong>Programming Examples</strong>
+
+                        <small>
+                            Logic, functionality &amp;
+                            interactive applications
+                        </small>
+
+                    </div>
+
+                    <span class="arrow">&#8599;</span>
+
+                </a>
+
+                <a href="database-examples.html"
+                   class="technical-link">
+
+                    <div>
+
+                        <strong>Database Examples</strong>
+
+                        <small>
+                            Data organization, analysis
+                            &amp; reporting
+                        </small>
+
+                    </div>
+
+                    <span class="arrow">&#8599;</span>
+
+                </a>
+
+            </article>
+
+        </section>
+
+
+        <!-- PERSONAL STATEMENT -->
+
+        <section class="personal-statement">
+
+            <span class="eyebrow">
+                The philosophy behind the work
+            </span>
+
+            <h2>
+                Meaningful work.<br>
+                Intentional living.
+            </h2>
+
+            <span class="eyebrow">
+                Creativity &middot;
+                Connection &middot;
+                Purpose
+            </span>
+
+        </section>
+
+
+        <!-- CONTACT -->
+
+        <section class="contact" aria-labelledby="contact-title">
+
+            <span class="eyebrow">
+                03 / Professional Connections
+            </span>
+
+            <h2 id="contact-title">
+                Let's <em>connect.</em>
+            </h2>
+
+            <p>
+                I welcome opportunities to learn,
+                collaborate, and build meaningful
+                professional relationships.
+            </p>
+
+            <div class="contact-links">
+
+                <a href="mailto:asiabennett06@gmail.com"
+                   data-email>
+                    Email &#8599;
+                </a>
+
+                <a data-linkedin class="button">
+                    Connect on LinkedIn &#8599;
+                </a>
+
+                <a href="resume.html">
+                    Résumé &#8599;
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- SHARED FOOTER -->
+
+    <footer id="site-footer"></footer>
+
+</div>
+
 </body>
 </html>

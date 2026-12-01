@@ -1,246 +1,164 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Resume | Asia Bennett</title>
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
-    <style>
-        :root {
-            --cream: #f8f4ed;
-            --tan: #d9c5ad;
-            --brown: #594337;
-            --eggplant: #48283f;
-            --light-tan: #e9ddce;
-        }
+    <meta name="description"
+          content="Explore Asia Bennett's education, professional experience, leadership, and qualifications.">
 
-        * {
-            box-sizing: border-box;
-        }
+    <title>Résumé | Asia Bennett</title>
 
-        body {
-            margin: 0;
-            background: var(--cream);
-            color: var(--brown);
-            font-family: Arial, sans-serif;
-            line-height: 1.8;
-        }
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 
-        .page {
-            padding: 0 6%;
-            max-width: 1120px;
-            margin: auto;
-        }
-
-        header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 30px 0;
-            border-bottom: 1px solid var(--tan);
-        }
-
-        .brand {
-            font-family: Georgia, serif;
-            font-size: 23px;
-            color: var(--eggplant);
-        }
-
-        nav a {
-            color: var(--brown);
-            text-decoration: none;
-            margin-left: 25px;
-            font-size: 13px;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-        }
-
-        nav a:hover, nav a.active {
-            color: var(--eggplant);
-            border-bottom: 1px solid var(--eggplant);
-            padding-bottom: 5px;
-        }
-
-        main {
-            padding: 60px 0;
-        }
-
-        .eyebrow {
-            font-size: 11px;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-        }
-
-        h1 {
-            font-family: Georgia, serif;
-            font-size: clamp(45px, 7vw, 76px);
-            font-weight: normal;
-            color: var(--eggplant);
-            line-height: 1.1;
-            margin: 15px 0;
-        }
-
-        h2 {
-            font-family: Georgia, serif;
-            font-weight: normal;
-            font-size: 30px;
-            color: var(--eggplant);
-            margin-bottom: 15px;
-        }
-
-        h3 {
-            font-size: 17px;
-            margin-bottom: 5px;
-        }
-
-        p {
-            margin-top: 8px;
-        }
-
-        a {
-            color: var(--eggplant);
-        }
-
-        .downloads {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
-            margin: 30px 0;
-        }
-
-        .button {
-            display: inline-block;
-            padding: 12px 22px;
-            background: var(--eggplant);
-            color: var(--cream);
-            text-decoration: none;
-            font-size: 13px;
-            border: 1px solid var(--eggplant);
-            transition: 0.3s;
-        }
-
-        .button-outline {
-            background: transparent;
-            color: var(--eggplant);
-        }
-
-        .button:hover {
-            background: var(--brown);
-            color: var(--cream);
-        }
-
-        section {
-            border-top: 1px solid var(--tan);
-            padding: 25px 0;
-        }
-
-        .details {
-            font-size: 14px;
-            margin-top: 0;
-            font-style: italic;
-        }
-
-        .experience {
-            margin-bottom: 30px;
-        }
-
-        .skills {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-        }
-
-        .skill {
-            background: var(--light-tan);
-            padding: 7px 15px;
-            font-size: 13px;
-        }
-
-        footer {
-            border-top: 1px solid var(--tan);
-            padding: 25px 0;
-            text-align: center;
-            font-size: 11px;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-        }
-
-        @media (max-width: 600px) {
-            header {
-                flex-direction: column;
-                gap: 15px;
-            }
-
-            nav a {
-                margin: 0 12px;
-            }
-
-            main {
-                padding: 35px 0;
-            }
-        }
-    </style>
 </head>
 
-<body>
+<body class="resume-page">
 
-    <div class="page">
+<div class="page">
 
-        <!-- Navigation -->
+    <!-- SHARED NAVIGATION -->
 
-        <header>
-            <span class="brand">Asia Bennett</span>
+    <header id="site-header"></header>
 
-<nav>
-    <a href="index.html">Home</a>
-    <a href="resume.html">Resume</a>
-    <a href="cover-letter.html">Cover Letter</a>
-    <a href="written-skills.html">Written Skills</a>
-    <a href="soft-skills.html">Soft Skills</a>
-</nav>
-        </header>
 
-        <!-- Schema.org Microdata -->
+    <!-- SCHEMA.ORG MICRODATA -->
 
-        <main itemscope itemtype="https://schema.org/Person">
+    <main itemscope itemtype="https://schema.org/Person">
 
-            <span class="eyebrow">
-                Education &amp; Experience
-            </span>
 
-            <h1>My Resume.</h1>
+        <!-- HERO -->
 
-            <p itemprop="name">Asia Bennett</p>
+        <section class="hero" aria-labelledby="resume-title">
 
-            <p>
-                <a itemprop="email"
-                   href="mailto:asiabennett06@gmail.com">
-                    asiabennett06@gmail.com
-                </a>
-            </p>
+            <div>
 
-            <!-- Downloadable Resume Files -->
+                <span class="eyebrow">
+                    The Professional Journey / 2026
+                </span>
 
-            <div class="downloads">
+                <h1 id="resume-title">
+                    Experience<br>
+                    <em>&amp; growth.</em>
+                </h1>
 
-                <a href="resume.pdf"
-                   class="button" download>
-                    Download PDF
-                </a>
+                <div class="rule"></div>
 
-                <a href="resume.docx"
-                   class="button button-outline" download>
-                    Download Word
-                </a>
+                <p>
+                    Psychology student. Creative thinker.
+                    Purpose-driven leader.
+                </p>
+
+                <p>
+                    A professional résumé reflecting my
+                    education, experience, leadership,
+                    and commitment to continuous growth.
+                </p>
+
+                <div class="downloads">
+
+                    <a href="resume.pdf"
+                       class="button"
+                       download>
+                        Download PDF &#8595;
+                    </a>
+
+                    <a href="resume.docx"
+                       class="button button-outline"
+                       download>
+                        Word Document &#8595;
+                    </a>
+
+                </div>
 
             </div>
 
-            <!-- Professional Summary -->
 
-            <section>
+            <!-- PROFESSIONAL PROFILE -->
 
-                <h2>Professional Summary</h2>
+            <aside class="profile">
+
+                <span class="eyebrow">
+                    At a glance
+                </span>
+
+                <h2 itemprop="name">
+                    Asia Bennett
+                </h2>
+
+                <div class="profile-details">
+
+                    <p>Psychology Major</p>
+
+                    <p>Information Technology Minor</p>
+
+                    <p>Little Rock, Arkansas</p>
+
+                </div>
+
+                <div class="profile-links">
+
+                    <a itemprop="email"
+                       href="mailto:asiabennett06@gmail.com"
+                       data-email>
+                        Email &#8599;
+                    </a>
+
+                    <a itemprop="sameAs"
+                       data-linkedin>
+                        LinkedIn &#8599;
+                    </a>
+
+                </div>
+
+            </aside>
+
+        </section>
+
+
+        <!-- STATEMENT BANNER -->
+
+        <div class="statement-banner">
+
+            <span>Leadership</span>
+            <span class="star" aria-hidden="true">&#10023;</span>
+
+            <span>Service</span>
+            <span class="star" aria-hidden="true">&#10023;</span>
+
+            <span>Creativity</span>
+            <span class="star" aria-hidden="true">&#10023;</span>
+
+            <span>Growth</span>
+
+        </div>
+
+
+        <!-- PROFESSIONAL SUMMARY -->
+
+        <section class="resume-section">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">
+                    01 / Profile
+                </span>
+
+                <h2>
+                    Professional<br>
+                    <em>summary.</em>
+                </h2>
+
+                <div class="rule"></div>
+
+            </div>
+
+            <div class="section-content">
 
                 <p itemprop="description">
                     Motivated Psychology student with a minor
@@ -249,63 +167,116 @@
                     and leadership. Skilled in project
                     management, budgeting, team evaluation,
                     planning, and program execution.
+                </p>
+
+                <p>
                     Passionate about serving others and
                     creating positive environments for
                     children and youth.
                 </p>
 
-            </section>
+            </div>
 
-            <!-- Education -->
+        </section>
 
-            <section>
 
-                <h2>Education</h2>
+        <!-- EDUCATION -->
 
-                <h3>
-                    University of Arkansas at Little Rock
-                </h3>
+        <section class="resume-section">
 
-                <p class="details">Little Rock, Arkansas</p>
+            <div class="section-heading">
 
-                <p>
-                    Bachelor's Degree in Psychology
-                    (In Progress)<br>
-                    Minor: Information Technology
-                </p>
+                <span class="eyebrow">
+                    02 / Academic Journey
+                </span>
 
-                <div itemprop="alumniOf"
-                     itemscope
-                     itemtype="https://schema.org/HighSchool">
+                <h2>Education.</h2>
 
-                    <h3 itemprop="name">
-                        Watson Chapel High School
+                <div class="rule"></div>
+
+            </div>
+
+            <div class="section-content">
+
+                <article class="education-entry">
+
+                    <h3>
+                        University of Arkansas at Little Rock
                     </h3>
+
+                    <p class="details">
+                        Little Rock, Arkansas
+                    </p>
+
+                    <p>
+                        Bachelor's Degree in Psychology
+                        (In Progress)<br>
+                        Minor: Information Technology
+                    </p>
+
+                </article>
+
+                <article class="education-entry">
+
+                    <div itemprop="alumniOf"
+                         itemscope
+                         itemtype="https://schema.org/HighSchool">
+
+                        <h3 itemprop="name">
+                            Watson Chapel High School
+                        </h3>
+
+                    </div>
+
+                    <p class="details">
+                        Pine Bluff, Arkansas
+                    </p>
+
+                    <p>
+                        High School Diploma &mdash; May 2024
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROFESSIONAL EXPERIENCE -->
+
+        <section class="experience-section">
+
+            <span class="eyebrow">
+                03 / Professional Journey
+            </span>
+
+            <h2>Experience.</h2>
+
+
+            <!-- CHILDREN'S DIRECTOR -->
+
+            <article class="experience-entry">
+
+                <div class="experience-date">
+
+                    <span class="experience-number">01.</span>
+
+                    April 5, 2026<br>
+                    &mdash; October 7, 2026
 
                 </div>
 
-                <p class="details">Pine Bluff, Arkansas</p>
-
-                <p>High School Diploma — May 2024</p>
-
-            </section>
-
-            <!-- Professional Experience -->
-
-            <section>
-
-                <h2>Professional Experience</h2>
-
-                <div class="experience">
+                <div class="experience-content">
 
                     <h3>Children's Director</h3>
 
-                    <p class="details">
-                        First Baptist Church of Maumelle<br>
-                        April 5, 2026 – October 7, 2026
+                    <p class="organization">
+                        First Baptist Church of Maumelle
                     </p>
 
                     <ul>
+
                         <li>
                             Coordinated children's programs,
                             activities, and ministry initiatives.
@@ -322,19 +293,33 @@
                             supported effective teamwork
                             and leadership.
                         </li>
+
                     </ul>
 
                 </div>
 
-                <div class="experience">
+            </article>
+
+
+            <!-- CHASSE AMBASSADOR -->
+
+            <article class="experience-entry">
+
+                <div class="experience-date">
+
+                    <span class="experience-number">02.</span>
+
+                    August 2025<br>
+                    &mdash; May 2026
+
+                </div>
+
+                <div class="experience-content">
 
                     <h3>CHASSE Ambassador</h3>
 
-                    <p class="details">
-                        August 2025 – May 2026
-                    </p>
-
                     <ul>
+
                         <li>
                             Represented and supported CHASSE
                             initiatives while engaging with
@@ -346,21 +331,38 @@
                             leadership, teamwork, and
                             event-support skills.
                         </li>
+
                     </ul>
 
                 </div>
 
-                <div class="experience">
+            </article>
+
+
+            <!-- ASSISTANT TEACHER -->
+
+            <article class="experience-entry">
+
+                <div class="experience-date">
+
+                    <span class="experience-number">03.</span>
+
+                    May 2025<br>
+                    &mdash; August 2025
+
+                </div>
+
+                <div class="experience-content">
 
                     <h3>Assistant Teacher</h3>
 
-                    <p class="details">
+                    <p class="organization">
                         Arkansas Baptist Children and
-                        Family Ministries – Explorer Academy<br>
-                        May 2025 – August 2025
+                        Family Ministries &mdash; Explorer Academy
                     </p>
 
                     <ul>
+
                         <li>
                             Assisted lead teachers with
                             classroom instruction and
@@ -377,20 +379,37 @@
                             Encouraged student engagement
                             and development.
                         </li>
+
                     </ul>
 
                 </div>
 
-                <div class="experience">
+            </article>
+
+
+            <!-- YOUTH MINISTRY INTERN -->
+
+            <article class="experience-entry">
+
+                <div class="experience-date">
+
+                    <span class="experience-number">04.</span>
+
+                    June 2025<br>
+                    &mdash; August 2025
+
+                </div>
+
+                <div class="experience-content">
 
                     <h3>Youth Ministry Intern</h3>
 
-                    <p class="details">
-                        Second Baptist Jacksonville<br>
-                        June 2025 – August 2025
+                    <p class="organization">
+                        Second Baptist Jacksonville
                     </p>
 
                     <ul>
+
                         <li>
                             Assisted with youth programs
                             and activities.
@@ -401,17 +420,32 @@
                             supported youth development
                             initiatives.
                         </li>
+
                     </ul>
 
                 </div>
 
-                <div class="experience">
+            </article>
+
+
+            <!-- HAIR STYLIST -->
+
+            <article class="experience-entry">
+
+                <div class="experience-date">
+
+                    <span class="experience-number">05.</span>
+
+                    Self-Employed
+
+                </div>
+
+                <div class="experience-content">
 
                     <h3>Hair Stylist</h3>
 
-                    <p class="details">Self-Employed</p>
-
                     <ul>
+
                         <li>
                             Provided hairstyling and braiding
                             services while maintaining strong
@@ -427,128 +461,284 @@
                             Delivered excellent customer
                             service and client satisfaction.
                         </li>
+
                     </ul>
 
                 </div>
 
-            </section>
+            </article>
 
-            <!-- Certifications -->
+        </section>
 
-            <section>
 
-                <h2>Certifications</h2>
+        <!-- PROFESSIONAL SKILLS -->
 
-                <ul>
-                    <li>CPR Certified</li>
-                    <li>Paraprofessional Certification</li>
-                </ul>
+        <section class="skills-section">
 
-            </section>
+            <span class="eyebrow">
+                04 / Capabilities
+            </span>
 
-            <!-- Professional Skills -->
+            <h2>
+                What I <em>bring.</em>
+            </h2>
 
-            <section>
+            <p class="skills-intro">
+                A combination of interpersonal strengths,
+                creative abilities, and organizational
+                skills developed through academic and
+                professional experiences.
+            </p>
 
-                <h2>Skills</h2>
+            <div class="skills-grid">
 
-                <div class="skills">
+                <div class="skill-group">
 
-                    <span class="skill" itemprop="knowsAbout">
-                        Drawing &amp; Creative Arts
-                    </span>
+                    <h3>People &amp; Leadership</h3>
 
-                    <span class="skill" itemprop="knowsAbout">
-                        Hairstyling &amp; Braiding
-                    </span>
+                    <ul>
+                        <li itemprop="knowsAbout">
+                            Communication
+                        </li>
 
-                    <span class="skill" itemprop="knowsAbout">
-                        Communication
-                    </span>
+                        <li itemprop="knowsAbout">
+                            Leadership &amp; Teamwork
+                        </li>
 
-                    <span class="skill" itemprop="knowsAbout">
-                        Customer Service
-                    </span>
-
-                    <span class="skill" itemprop="knowsAbout">
-                        Adaptability
-                    </span>
-
-                    <span class="skill" itemprop="knowsAbout">
-                        Leadership &amp; Teamwork
-                    </span>
-
-                    <span class="skill" itemprop="knowsAbout">
-                        Planning
-                    </span>
-
-                    <span class="skill" itemprop="knowsAbout">
-                        Project Management
-                    </span>
-
-                    <span class="skill" itemprop="knowsAbout">
-                        Budgeting
-                    </span>
+                        <li itemprop="knowsAbout">
+                            Customer Service
+                        </li>
+                    </ul>
 
                 </div>
 
-            </section>
+                <div class="skill-group">
 
-            <!-- Volunteer Experience -->
+                    <h3>Creative Expression</h3>
 
-            <section>
+                    <ul>
+                        <li itemprop="knowsAbout">
+                            Drawing &amp; Creative Arts
+                        </li>
 
-                <h2>Volunteer Experience</h2>
+                        <li itemprop="knowsAbout">
+                            Hairstyling &amp; Braiding
+                        </li>
+                    </ul>
 
-                <h3>Campus Garden</h3>
-                <p class="details">September 2024</p>
+                </div>
 
-                <h3>Arkansas Food Bank</h3>
-                <p class="details">February 2025</p>
+                <div class="skill-group">
 
-                <h3>Beach Reach</h3>
-                <p class="details">March 2025</p>
+                    <h3>Organization</h3>
 
-            </section>
+                    <ul>
+                        <li itemprop="knowsAbout">
+                            Project Management
+                        </li>
 
-            <!-- Awards and Recognition -->
+                        <li itemprop="knowsAbout">
+                            Planning
+                        </li>
 
-            <section>
+                        <li itemprop="knowsAbout">
+                            Budgeting
+                        </li>
+                    </ul>
 
-                <h2>Awards &amp; Recognition</h2>
+                </div>
 
-                <ul>
-                    <li>
-                        <span itemprop="award">
+                <div class="skill-group">
+
+                    <h3>Personal Strengths</h3>
+
+                    <ul>
+                        <li itemprop="knowsAbout">
+                            Adaptability
+                        </li>
+
+                        <li>Attention to Detail</li>
+
+                        <li>Collaboration</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CERTIFICATIONS -->
+
+        <section class="resume-section">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">
+                    05 / Qualifications
+                </span>
+
+                <h2>Certifications.</h2>
+
+                <div class="rule"></div>
+
+            </div>
+
+            <div class="section-content">
+
+                <div class="certification">
+
+                    <span class="certification-symbol"
+                          aria-hidden="true">
+                        &#10023;
+                    </span>
+
+                    <h3>CPR Certified</h3>
+
+                </div>
+
+                <div class="certification">
+
+                    <span class="certification-symbol"
+                          aria-hidden="true">
+                        &#10023;
+                    </span>
+
+                    <h3>
+                        Paraprofessional Certification
+                    </h3>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SERVICE AND RECOGNITION -->
+
+        <section class="recognition-section">
+
+            <span class="eyebrow">
+                06 / Beyond the Classroom
+            </span>
+
+            <h2>
+                Service &amp; <em>recognition.</em>
+            </h2>
+
+            <div class="recognition-grid">
+
+
+                <!-- VOLUNTEER EXPERIENCE -->
+
+                <div class="recognition-column">
+
+                    <h3>Volunteer Experience</h3>
+
+                    <article class="recognition-entry">
+                        <h4>Campus Garden</h4>
+                        <p>September 2024</p>
+                    </article>
+
+                    <article class="recognition-entry">
+                        <h4>Arkansas Food Bank</h4>
+                        <p>February 2025</p>
+                    </article>
+
+                    <article class="recognition-entry">
+                        <h4>Beach Reach</h4>
+                        <p>March 2025</p>
+                    </article>
+
+                </div>
+
+
+                <!-- AWARDS -->
+
+                <div class="recognition-column">
+
+                    <h3>Awards &amp; Recognition</h3>
+
+                    <article class="recognition-entry">
+
+                        <h4 itemprop="award">
                             Homecoming Queen
-                        </span>
-                        — October 2023
-                    </li>
+                        </h4>
 
-                    <li>
-                        <span itemprop="award">
+                        <p>October 2023</p>
+
+                    </article>
+
+                    <article class="recognition-entry">
+
+                        <h4 itemprop="award">
                             Margaret Spearman Award, Debutante
-                        </span>
-                        — December 2023
-                    </li>
+                        </h4>
 
-                    <li itemprop="award">
-                        Chancellor Leadership Scholar
-                    </li>
-                </ul>
+                        <p>December 2023</p>
 
-            </section>
+                    </article>
 
-        </main>
+                    <article class="recognition-entry">
 
-        <!-- Footer -->
+                        <h4 itemprop="award">
+                            Chancellor Leadership Scholar
+                        </h4>
 
-        <footer>
-            Asia Bennett &copy; 2026
-            &middot; Personal Portfolio
-        </footer>
+                    </article>
 
-    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT AND NEXT PAGE -->
+
+        <section class="next-section">
+
+            <span class="eyebrow">
+                The Next Chapter
+            </span>
+
+            <h2>
+                Let's work <em>together.</em>
+            </h2>
+
+            <p>
+                I welcome opportunities to contribute my
+                skills, continue learning, and make a
+                meaningful impact through my work.
+            </p>
+
+            <div class="next-links">
+
+                <a href="cover-letter.html"
+                   class="button">
+                    View My Cover Letter &#8599;
+                </a>
+
+                <a href="mailto:asiabennett06@gmail.com"
+                   class="button button-outline"
+                   data-email>
+                    Get In Touch &#8599;
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- SHARED FOOTER -->
+
+    <footer id="site-footer"></footer>
+
+</div>
 
 </body>
 </html>

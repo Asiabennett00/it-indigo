@@ -1,0 +1,2977 @@
+
+/* ========================================
+   ASIA BENNETT — PROFESSIONAL PORTFOLIO
+   Global Stylesheet
+======================================== */
+
+
+/* COLOR PALETTE */
+
+:root {
+    --cream: #f8f4ed;
+    --tan: #d9c5ad;
+    --brown: #594337;
+    --eggplant: #48283f;
+    --paper: #fffcf7;
+    --sand: #e9ddce;
+}
+
+
+/* GLOBAL RESET */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--brown);
+    font-family: Arial, sans-serif;
+}
+
+.page {
+    max-width: 1250px;
+    margin: auto;
+    padding: 0 6%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+h1, h2, h3, h4 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-weight: normal;
+    color: var(--eggplant);
+}
+
+p, li {
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+.eyebrow {
+    font-size: 10px;
+    letter-spacing: .22em;
+    text-transform: uppercase;
+    font-weight: bold;
+    line-height: 1.7;
+}
+
+a:focus-visible,
+summary:focus-visible {
+    outline: 2px solid var(--eggplant);
+    outline-offset: 5px;
+}
+
+
+/* ========================================
+   NAVIGATION
+======================================== */
+
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 28px 0;
+    border-bottom: 1px solid var(--tan);
+    gap: 25px;
+    position: relative;
+    z-index: 100;
+}
+
+.brand {
+    font-family: Georgia, serif;
+    font-size: 26px;
+    color: var(--eggplant);
+    letter-spacing: -1px;
+    white-space: nowrap;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.main-nav > a,
+.main-nav summary {
+    font-size: 11px;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    color: var(--brown);
+    cursor: pointer;
+    padding: 8px 0;
+    white-space: nowrap;
+}
+
+.main-nav > a:hover,
+.main-nav summary:hover {
+    color: var(--eggplant);
+}
+
+.main-nav > a.active,
+.dropdown.current summary {
+    border-bottom: 1px solid var(--eggplant);
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown summary {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.dropdown summary::-webkit-details-marker {
+    display: none;
+}
+
+.dropdown summary::after {
+    content: "";
+    width: 5px;
+    height: 5px;
+    border-right: 1px solid currentColor;
+    border-bottom: 1px solid currentColor;
+    transform: rotate(45deg);
+    margin-top: -3px;
+    transition: transform .2s;
+}
+
+.dropdown[open] summary::after {
+    transform: rotate(225deg);
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    min-width: 230px;
+    background: var(--paper);
+    border: 1px solid var(--tan);
+    padding: 8px 0;
+    box-shadow: 0 12px 30px rgba(72,40,63,.08);
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 13px 20px;
+    font-size: 13px;
+    transition: background .2s;
+}
+
+.dropdown-menu a:hover,
+.dropdown-menu a.active {
+    background: var(--sand);
+    color: var(--eggplant);
+}
+
+
+/* ========================================
+   SHARED HERO
+======================================== */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1.3fr .8fr;
+    align-items: center;
+    gap: clamp(30px, 6vw, 75px);
+    padding: 50px 0;
+}
+
+.hero > * {
+    min-width: 0;
+}
+
+.hero h1 {
+    font-size: clamp(34px, 4.5vw, 57px);
+    line-height: 1.12;
+    letter-spacing: -.045em;
+    margin: 18px 0 22px;
+}
+
+.hero p {
+    max-width: 470px;
+}
+
+.rule {
+    width: 40px;
+    height: 2px;
+    background: var(--eggplant);
+    margin: 22px 0;
+}
+
+
+/* ========================================
+   BUTTONS AND LINKS
+======================================== */
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 15px 23px;
+    background: var(--eggplant);
+    color: var(--cream);
+    border: 1px solid var(--eggplant);
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    transition: background .25s, color .25s;
+}
+
+.button:hover {
+    background: transparent;
+    color: var(--eggplant);
+}
+
+.button-outline {
+    background: transparent;
+    color: var(--eggplant);
+}
+
+.button-outline:hover {
+    background: var(--eggplant);
+    color: var(--cream);
+}
+
+.text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 20px;
+    color: var(--eggplant);
+    border-bottom: 1px solid var(--tan);
+    padding-bottom: 6px;
+    font-size: 12px;
+    transition: border-color .2s;
+}
+
+.text-link:hover {
+    border-color: var(--eggplant);
+}
+
+.arrow {
+    display: inline-block;
+    transition: transform .25s;
+}
+
+.text-link:hover .arrow {
+    transform: translate(3px, -3px);
+}
+
+.downloads,
+.contact-links,
+.next-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+}
+
+
+/* ========================================
+   STATEMENT BANNER
+======================================== */
+
+.statement-banner {
+    background: var(--eggplant);
+    color: var(--cream);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px 15px;
+    font-family: Georgia, serif;
+    font-size: clamp(13px, 1.7vw, 19px);
+    font-style: italic;
+}
+
+.star {
+    color: var(--tan);
+}
+
+
+/* ========================================
+   EDITORIAL LAYOUTS
+======================================== */
+
+.section-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.editorial-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+}
+
+.editorial-card {
+    min-width: 0;
+}
+
+.editorial-card h3,
+.feature-copy h3 {
+    font-size: clamp(27px, 3.5vw, 39px);
+    line-height: 1.15;
+    letter-spacing: -1px;
+    margin: 12px 0;
+}
+
+.feature {
+    display: grid;
+    grid-template-columns: 1.15fr .85fr;
+    align-items: center;
+    gap: 50px;
+    margin: 55px 0;
+    padding: 35px 0;
+    border-top: 1px solid var(--tan);
+    border-bottom: 1px solid var(--tan);
+}
+
+.project-visual {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 16 / 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 23px;
+    background: var(--sand);
+}
+
+.project-visual img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .5s ease;
+}
+
+.project-visual:hover img {
+    transform: scale(1.04);
+}
+
+
+/* ========================================
+   CONTACT AND NEXT PAGE
+======================================== */
+
+.contact,
+.next-section {
+    text-align: center;
+    padding: 60px 0;
+}
+
+.contact h2,
+.next-section h2 {
+    font-size: clamp(36px, 5vw, 55px);
+    letter-spacing: -1.5px;
+    margin: 15px 0;
+}
+
+.contact p,
+.next-section p {
+    max-width: 500px;
+    margin: 0 auto 25px;
+}
+
+.contact-links,
+.next-links {
+    justify-content: center;
+}
+
+
+/* ========================================
+   FOOTER
+======================================== */
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-top: 1px solid var(--tan);
+    padding: 25px 0 35px;
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 800px) {
+
+    .site-header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 23px 0;
+    }
+
+    .main-nav {
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .main-nav > a,
+    .main-nav summary {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .dropdown-menu {
+        right: auto;
+        left: 50%;
+        transform: translateX(-50%);
+        min-width: 195px;
+    }
+
+    .hero,
+    .editorial-grid,
+    .feature {
+        gap: 30px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .hero,
+    .editorial-grid,
+    .feature {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 35px 0;
+    }
+
+    .hero h1 {
+        font-size: clamp(34px, 9vw, 46px);
+    }
+
+    .statement-banner {
+        font-size: 12px;
+        gap: 10px;
+    }
+
+    .contact,
+    .next-section {
+        padding: 40px 0;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .main-nav {
+        gap: 12px;
+    }
+
+    .main-nav > a,
+    .main-nav summary {
+        font-size: 9px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *, *::before, *::after {
+        transition: none !important;
+    }
+
+}
+
+@media print {
+
+    .site-header,
+    .statement-banner,
+    .downloads,
+    .next-section,
+    footer {
+        display: none;
+    }
+
+    body {
+        background: white;
+        color: black;
+    }
+
+    .page {
+        max-width: none;
+        padding: 0;
+    }
+
+}
+
+/* ========================================
+   HOMEPAGE — PORTRAIT
+======================================== */
+
+.hero-copy {
+    min-width: 0;
+}
+
+.hero-copy p {
+    margin-bottom: 25px;
+}
+
+.portrait {
+    width: 100%;
+    max-width: 320px;
+    margin: auto;
+}
+
+.portrait-frame {
+    padding: 12px;
+    background: var(--tan);
+}
+
+.photo {
+    aspect-ratio: 4 / 5;
+    position: relative;
+    background: var(--sand);
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+}
+
+.photo img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.placeholder {
+    font-family: Georgia, serif;
+    font-style: italic;
+    text-align: center;
+    padding: 20px;
+}
+
+.portrait figcaption {
+    text-align: right;
+    padding-top: 13px;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+
+/* ========================================
+   HOMEPAGE — ABOUT
+======================================== */
+
+.about {
+    display: grid;
+    grid-template-columns: .85fr 1.15fr;
+    gap: 65px;
+    padding: 65px 0;
+    border-bottom: 1px solid var(--tan);
+}
+
+.about h2 {
+    font-size: clamp(32px, 4vw, 48px);
+    line-height: 1.15;
+    letter-spacing: -1.5px;
+    margin: 16px 0;
+}
+
+.about-copy p:first-child {
+    margin-top: 0;
+}
+
+.about-copy p:last-child {
+    margin-bottom: 0;
+}
+
+.signature {
+    font-family: Georgia, serif;
+    font-style: italic;
+    color: var(--eggplant);
+    font-size: 23px;
+    margin-top: 25px;
+}
+
+
+/* ========================================
+   HOMEPAGE — SELECTED WORK
+======================================== */
+
+.work {
+    padding: 65px 0;
+}
+
+.work-heading {
+    font-size: clamp(48px, 7vw, 80px);
+    line-height: 1;
+    letter-spacing: -3px;
+    margin: 20px 0;
+}
+
+.work-intro {
+    max-width: 560px;
+    margin-bottom: 40px;
+}
+
+.work .editorial-grid {
+    padding-top: 30px;
+    border-top: 1px solid var(--tan);
+}
+
+.writing-visual {
+    background: var(--sand);
+}
+
+.leadership-visual {
+    background: var(--tan);
+}
+
+.visual-word {
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 5vw, 57px);
+    font-style: italic;
+    color: var(--eggplant);
+}
+
+.visual-number {
+    position: absolute;
+    top: 15px;
+    left: 17px;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.visual-caption {
+    position: absolute;
+    bottom: 15px;
+    right: 17px;
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.editorial-card p {
+    max-width: 420px;
+    margin: 10px 0 18px;
+}
+
+
+/* ========================================
+   HOMEPAGE — WEB FEATURE
+======================================== */
+
+.web-visual {
+    background: var(--eggplant);
+    color: var(--cream);
+    min-height: 270px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    padding: 30px;
+}
+
+.web-visual img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.browser {
+    width: 90%;
+    background: var(--cream);
+    color: var(--eggplant);
+    box-shadow: 12px 12px 0 rgba(217,197,173,.3);
+}
+
+.browser-top {
+    padding: 12px;
+    border-bottom: 1px solid var(--tan);
+    display: flex;
+    gap: 5px;
+}
+
+.browser-dot {
+    width: 6px;
+    height: 6px;
+    background: var(--tan);
+    border-radius: 50%;
+}
+
+.browser-content {
+    padding: 30px 15px;
+    text-align: center;
+}
+
+.browser-content span {
+    font-size: 8px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.browser-content h3 {
+    font-size: clamp(26px, 4vw, 43px);
+    font-style: italic;
+    margin: 12px 0;
+}
+
+.feature-copy p {
+    margin-bottom: 22px;
+}
+
+
+/* ========================================
+   HOMEPAGE — TECHNICAL WORK
+======================================== */
+
+.technical {
+    background: var(--eggplant);
+    color: var(--cream);
+    padding: clamp(28px, 5vw, 55px);
+    position: relative;
+    overflow: hidden;
+}
+
+.technical::after {
+    content: "{ }";
+    position: absolute;
+    top: 10px;
+    right: 25px;
+    font-family: Georgia, serif;
+    font-size: clamp(80px, 14vw, 170px);
+    color: rgba(217,197,173,.07);
+    pointer-events: none;
+}
+
+.technical .eyebrow {
+    color: var(--tan);
+}
+
+.technical h3 {
+    color: var(--cream);
+    font-size: clamp(32px, 5vw, 50px);
+    letter-spacing: -1.5px;
+    margin: 16px 0;
+}
+
+.technical p {
+    max-width: 560px;
+    margin-bottom: 30px;
+}
+
+.technical-link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    border-top: 1px solid rgba(217,197,173,.35);
+    padding: 20px 0;
+    transition: padding .25s;
+}
+
+.technical-link:last-child {
+    border-bottom: 1px solid rgba(217,197,173,.35);
+}
+
+.technical-link:hover {
+    padding-left: 10px;
+}
+
+.technical-link strong {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-weight: normal;
+}
+
+.technical-link small {
+    display: block;
+    color: var(--tan);
+    font-size: 11px;
+    line-height: 1.6;
+    margin-top: 7px;
+}
+
+.technical-link .arrow {
+    color: var(--tan);
+    font-size: 24px;
+}
+
+
+/* ========================================
+   HOMEPAGE — PERSONAL STATEMENT
+======================================== */
+
+.personal-statement {
+    text-align: center;
+    padding: 55px 15px;
+    border-bottom: 1px solid var(--tan);
+}
+
+.personal-statement h2 {
+    font-size: clamp(28px, 4.5vw, 45px);
+    font-style: italic;
+    letter-spacing: -1px;
+    margin: 20px 0;
+}
+
+.contact-links a:not(.button) {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    border-bottom: 1px solid var(--tan);
+    padding-bottom: 6px;
+}
+
+.contact-links a:not(.button):hover {
+    border-color: var(--eggplant);
+}
+
+
+/* ========================================
+   RESUME — PROFESSIONAL PROFILE
+======================================== */
+
+.downloads {
+    margin-top: 25px;
+}
+
+.profile {
+    background: var(--sand);
+    padding: clamp(25px, 4vw, 40px);
+    position: relative;
+}
+
+.profile::before {
+    content: "";
+    position: absolute;
+    inset: 12px;
+    border: 1px solid var(--tan);
+    pointer-events: none;
+}
+
+.profile h2 {
+    font-size: clamp(28px, 3.5vw, 38px);
+    margin: 15px 0;
+    letter-spacing: -1px;
+}
+
+.profile-details {
+    border-top: 1px solid var(--tan);
+    border-bottom: 1px solid var(--tan);
+    padding: 15px 0;
+    margin: 20px 0;
+}
+
+.profile-details p {
+    margin: 5px 0;
+    font-size: 13px;
+}
+
+.profile-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.profile-links a {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    border-bottom: 1px solid var(--tan);
+    padding-bottom: 5px;
+}
+
+.profile-links a:hover {
+    border-color: var(--eggplant);
+}
+
+
+/* ========================================
+   RESUME — EDITORIAL SECTIONS
+======================================== */
+
+.resume-section {
+    display: grid;
+    grid-template-columns: .75fr 1.25fr;
+    gap: clamp(30px, 6vw, 75px);
+    padding: 50px 0;
+    border-bottom: 1px solid var(--tan);
+}
+
+.section-heading h2 {
+    font-size: clamp(30px, 4vw, 44px);
+    line-height: 1.15;
+    letter-spacing: -1.5px;
+    margin: 15px 0;
+    overflow-wrap: break-word;
+}
+
+.section-content > p:first-child {
+    margin-top: 0;
+}
+
+.section-content > p:last-child {
+    margin-bottom: 0;
+}
+
+.section-content h3 {
+    font-size: 25px;
+    line-height: 1.3;
+    margin: 0 0 10px;
+}
+
+.details {
+    font-size: 13px;
+    font-style: italic;
+    margin: 5px 0;
+}
+
+.education-entry + .education-entry {
+    border-top: 1px solid var(--tan);
+    padding-top: 25px;
+    margin-top: 25px;
+}
+
+
+/* ========================================
+   RESUME — EXPERIENCE TIMELINE
+======================================== */
+
+.experience-section {
+    padding: 55px 0;
+}
+
+.experience-section > h2 {
+    font-size: clamp(40px, 6vw, 65px);
+    letter-spacing: -2px;
+    margin: 15px 0 30px;
+}
+
+.experience-entry {
+    display: grid;
+    grid-template-columns: .65fr 1.35fr;
+    gap: 35px;
+    padding: 30px 0;
+    border-top: 1px solid var(--tan);
+}
+
+.experience-date {
+    font-size: 11px;
+    line-height: 1.8;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding-top: 6px;
+}
+
+.experience-number {
+    display: block;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 30px;
+    color: var(--eggplant);
+    margin-bottom: 12px;
+}
+
+.experience-content h3 {
+    font-size: clamp(26px, 3.5vw, 35px);
+    line-height: 1.2;
+    letter-spacing: -.8px;
+    margin: 0 0 8px;
+}
+
+.organization {
+    font-size: 13px;
+    font-style: italic;
+    margin: 5px 0 18px;
+}
+
+.experience-content ul {
+    padding-left: 18px;
+    margin: 0;
+}
+
+.experience-content li {
+    padding-left: 5px;
+    margin-bottom: 7px;
+}
+
+.experience-content li::marker {
+    color: var(--eggplant);
+}
+
+
+/* ========================================
+   RESUME — SKILLS
+======================================== */
+
+.skills-section {
+    background: var(--eggplant);
+    color: var(--cream);
+    padding: clamp(28px, 5vw, 55px);
+}
+
+.skills-section .eyebrow {
+    color: var(--tan);
+}
+
+.skills-section h2 {
+    font-size: clamp(36px, 5vw, 55px);
+    color: var(--cream);
+    letter-spacing: -1.5px;
+    margin: 15px 0;
+}
+
+.skills-intro {
+    max-width: 550px;
+    margin-bottom: 35px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+}
+
+.skill-group {
+    border-top: 1px solid rgba(217,197,173,.4);
+    padding-top: 20px;
+}
+
+.skill-group h3 {
+    font-size: 25px;
+    color: var(--cream);
+    margin: 0 0 15px;
+}
+
+.skill-group ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.skill-group li {
+    color: var(--tan);
+    font-size: 13px;
+    margin: 5px 0;
+}
+
+
+/* ========================================
+   RESUME — CERTIFICATIONS
+======================================== */
+
+.certification {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 17px 0;
+    border-bottom: 1px solid var(--tan);
+}
+
+.certification:first-child {
+    border-top: 1px solid var(--tan);
+}
+
+.certification-symbol {
+    font-size: 24px;
+    color: var(--eggplant);
+}
+
+.certification h3 {
+    margin: 0;
+    font-size: 22px;
+}
+
+
+/* ========================================
+   RESUME — SERVICE AND RECOGNITION
+======================================== */
+
+.recognition-section {
+    padding: 55px 0;
+    border-bottom: 1px solid var(--tan);
+}
+
+.recognition-section > h2 {
+    font-size: clamp(36px, 5vw, 55px);
+    letter-spacing: -1.5px;
+    margin: 15px 0 35px;
+}
+
+.recognition-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+.recognition-column > h3 {
+    font-size: 28px;
+    margin: 0 0 20px;
+}
+
+.recognition-entry {
+    border-top: 1px solid var(--tan);
+    padding: 20px 0;
+}
+
+.recognition-entry h4 {
+    font-size: 21px;
+    line-height: 1.4;
+    margin: 0 0 6px;
+}
+
+.recognition-entry p {
+    margin: 0;
+    font-size: 12px;
+}
+
+
+/* ========================================
+   ADDITIONAL RESPONSIVE STYLES
+======================================== */
+
+@media (max-width: 800px) {
+
+    .about,
+    .resume-section,
+    .recognition-grid {
+        gap: 30px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .about,
+    .resume-section,
+    .experience-entry,
+    .recognition-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .portrait {
+        max-width: 260px;
+    }
+
+    .about,
+    .work,
+    .resume-section,
+    .experience-section,
+    .recognition-section {
+        padding: 40px 0;
+    }
+
+    .work .editorial-grid {
+        gap: 40px;
+    }
+
+    .feature {
+        margin: 35px 0;
+    }
+
+    .technical-link strong {
+        font-size: 20px;
+    }
+
+    .personal-statement {
+        padding: 35px 0;
+    }
+
+    .experience-entry {
+        gap: 15px;
+    }
+
+    .experience-number {
+        display: inline-block;
+        margin-right: 12px;
+        margin-bottom: 0;
+        font-size: 22px;
+    }
+
+    .skills-grid {
+        gap: 25px;
+    }
+
+    .skill-group h3 {
+        font-size: 21px;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* ========================================
+   RESUME — PRINT STYLES
+======================================== */
+
+@media print {
+
+    .resume-page .hero,
+    .resume-section,
+    .experience-entry,
+    .recognition-grid {
+        display: block;
+    }
+
+    .resume-page .hero,
+    .resume-section,
+    .experience-section,
+    .recognition-section {
+        padding: 15px 0;
+    }
+
+    .profile,
+    .skills-section {
+        background: white;
+        color: black;
+        padding: 15px 0;
+    }
+
+    .profile::before {
+        display: none;
+    }
+
+    .skills-section h2,
+    .skills-section h3,
+    .skills-section li,
+    .skills-section .eyebrow {
+        color: black;
+    }
+
+    .experience-entry,
+    .education-entry,
+    .recognition-entry {
+        break-inside: avoid;
+    }
+
+}
+
+/* ========================================
+   COVER LETTER — INTRODUCTION
+======================================== */
+
+.cover-page .hero {
+    grid-template-columns: 1.5fr .5fr;
+    padding: 45px 0;
+}
+
+.cover-page .hero h1 {
+    font-size: clamp(38px, 5vw, 60px);
+}
+
+.cover-page .hero p {
+    max-width: 490px;
+}
+
+
+/* ========================================
+   COVER LETTER — PERSONAL MONOGRAM
+======================================== */
+
+.monogram-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+}
+
+.monogram {
+    width: 150px;
+    aspect-ratio: 1;
+    border: 1px solid var(--tan);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    position: relative;
+}
+
+.monogram::before {
+    content: "";
+    position: absolute;
+    inset: 8px;
+    border: 1px solid var(--tan);
+    border-radius: 50%;
+}
+
+.monogram-letters {
+    display: flex;
+    align-items: center;
+    font-family: Georgia, serif;
+    font-size: 65px;
+    line-height: 1;
+    color: var(--eggplant);
+}
+
+.monogram-letters span:last-child {
+    font-style: italic;
+    margin-left: -12px;
+    transform: translateY(10px);
+    color: var(--brown);
+}
+
+.monogram-star {
+    position: absolute;
+    top: 20px;
+    color: var(--eggplant);
+    font-size: 15px;
+}
+
+
+/* ========================================
+   COVER LETTER — STATIONERY FRAME
+======================================== */
+
+.letter-section {
+    background: var(--sand);
+    margin-top: 45px;
+    padding: clamp(18px, 4vw, 45px);
+}
+
+.letter-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.print-link {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid var(--brown);
+    color: var(--eggplant);
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 5px 0;
+    cursor: pointer;
+    transition: opacity .2s;
+}
+
+.print-link:hover {
+    opacity: .65;
+}
+
+.print-link:focus-visible {
+    outline: 2px solid var(--eggplant);
+    outline-offset: 5px;
+}
+
+
+/* ========================================
+   COVER LETTER — PAPER
+======================================== */
+
+.letter {
+    background: var(--paper);
+    border: 1px solid var(--tan);
+    border-top: 4px solid var(--eggplant);
+    padding: clamp(25px, 6vw, 65px);
+    max-width: 850px;
+    margin: auto;
+    box-shadow: 0 12px 35px rgba(72, 40, 63, .06);
+}
+
+.letterhead {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    border-bottom: 1px solid var(--tan);
+    padding-bottom: 25px;
+    margin-bottom: 35px;
+}
+
+.letterhead h2 {
+    font-size: clamp(30px, 4vw, 43px);
+    letter-spacing: -1.5px;
+    margin: 0 0 10px;
+}
+
+.letterhead .eyebrow {
+    font-size: 9px;
+}
+
+.letterhead-mark {
+    font-family: Georgia, serif;
+    font-style: italic;
+    color: var(--eggplant);
+    font-size: 35px;
+}
+
+.letter-contact {
+    margin-top: 15px;
+}
+
+.letter-contact p {
+    font-size: 12px;
+    line-height: 1.7;
+    margin: 4px 0;
+}
+
+.letter-contact a {
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+.letter-contact a:hover {
+    text-decoration: underline;
+}
+
+
+/* ========================================
+   COVER LETTER — CONTENT
+======================================== */
+
+.letter-body p {
+    font-size: 15px;
+    line-height: 1.95;
+    margin: 0 0 22px;
+}
+
+.letter-body .salutation {
+    font-family: Georgia, serif;
+    font-size: 19px;
+    color: var(--eggplant);
+    margin-bottom: 25px;
+}
+
+.letter-closing {
+    margin-top: 35px;
+}
+
+.letter-closing p {
+    margin-bottom: 5px;
+}
+
+.letter-signature {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: clamp(30px, 4vw, 40px);
+    letter-spacing: -1px;
+    color: var(--eggplant);
+    margin: 12px 0 20px;
+}
+
+.letter-bottom {
+    border-top: 1px solid var(--tan);
+    padding-top: 20px;
+    margin-top: 30px;
+    font-size: 9px;
+    line-height: 1.8;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+
+/* ========================================
+   COVER LETTER — RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 600px) {
+
+    .cover-page .hero {
+        grid-template-columns: 1fr;
+        padding: 35px 0;
+        gap: 25px;
+    }
+
+    .monogram {
+        width: 115px;
+    }
+
+    .monogram-letters {
+        font-size: 48px;
+    }
+
+    .monogram-star {
+        top: 15px;
+        font-size: 11px;
+    }
+
+    .letter-section {
+        margin-top: 30px;
+        padding: 15px;
+    }
+
+    .letter-toolbar {
+        gap: 10px;
+    }
+
+    .letter {
+        padding: 25px 20px;
+    }
+
+    .letterhead {
+        gap: 10px;
+    }
+
+    .letterhead-mark {
+        font-size: 25px;
+    }
+
+    .letter-body p {
+        font-size: 14px;
+        line-height: 1.85;
+    }
+
+}
+
+
+/* ========================================
+   COVER LETTER — PRINT DESIGN
+======================================== */
+
+@media print {
+
+    .cover-page .hero,
+    .cover-page .statement-banner,
+    .cover-page .letter-toolbar,
+    .cover-page .next-section,
+    .cover-page .letter-bottom {
+        display: none;
+    }
+
+    .cover-page .letter-section {
+        background: white;
+        padding: 0;
+        margin: 0;
+    }
+
+    .cover-page .letter {
+        background: white;
+        border: none;
+        box-shadow: none;
+        max-width: none;
+        padding: 0;
+    }
+
+    .cover-page .letter-body p {
+        color: black;
+        font-size: 11pt;
+        line-height: 1.5;
+        margin-bottom: 14px;
+    }
+
+    .cover-page .letterhead {
+        padding-bottom: 15px;
+        margin-bottom: 20px;
+    }
+
+    .cover-page .letterhead h2,
+    .cover-page .letter-signature,
+    .cover-page .letterhead-mark {
+        color: black;
+    }
+
+    .cover-page .letter-closing {
+        break-inside: avoid;
+    }
+
+}
+
+/* ========================================
+   PORTFOLIO — CATEGORY HERO
+   Reusable across all portfolio pages
+======================================== */
+
+.portfolio-page .hero {
+    grid-template-columns: 1.5fr .5fr;
+    padding: 45px 0;
+}
+
+.portfolio-page .hero h1 {
+    font-size: clamp(38px, 5vw, 60px);
+}
+
+.category-mark {
+    text-align: center;
+}
+
+.category-symbol {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: clamp(75px, 12vw, 145px);
+    font-style: italic;
+    line-height: 1.1;
+    letter-spacing: -8px;
+    color: #b69a79;
+    margin-bottom: 15px;
+}
+
+.category-mark .eyebrow {
+    font-size: 9px;
+}
+
+
+/* ========================================
+   PORTFOLIO — PROJECT COLLECTION
+======================================== */
+
+.project-collection {
+    padding: 50px 0;
+}
+
+.project-collection > .section-label {
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--tan);
+}
+
+.project-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: clamp(30px, 6vw, 70px);
+    padding: 45px 0;
+    border-bottom: 1px solid var(--tan);
+}
+
+.project-row > * {
+    min-width: 0;
+}
+
+.project-row.reverse .project-media {
+    order: 2;
+}
+
+.project-row.reverse .project-copy {
+    order: 1;
+}
+
+.project-copy h2 {
+    font-size: clamp(28px, 3.8vw, 43px);
+    line-height: 1.18;
+    letter-spacing: -1.2px;
+    margin: 15px 0;
+}
+
+.project-meta {
+    font-size: 12px;
+    font-style: italic;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.project-copy p {
+    font-size: 14px;
+    line-height: 1.85;
+    margin: 15px 0;
+}
+
+.project-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+
+/* ========================================
+   PORTFOLIO — SKILLS DISPLAY
+======================================== */
+
+.project-skills {
+    border-top: 1px solid var(--tan);
+    padding-top: 18px;
+    margin-top: 25px;
+}
+
+.project-skills .eyebrow {
+    display: block;
+    margin-bottom: 12px;
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 15px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.skill-list li {
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.skill-list li::before {
+    content: "✧";
+    color: var(--eggplant);
+    margin-right: 7px;
+}
+
+
+/* ========================================
+   PORTFOLIO — PROJECT MEDIA
+======================================== */
+
+.project-media {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.media-caption {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 9px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    line-height: 1.7;
+}
+
+.document-stage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: clamp(25px, 5vw, 50px);
+    background: var(--tan);
+    overflow: hidden;
+}
+
+.document-stage.dark {
+    background: var(--eggplant);
+}
+
+.document-cover {
+    position: relative;
+    width: 100%;
+    max-width: 285px;
+    aspect-ratio: 3 / 4;
+    background: var(--paper);
+    padding: clamp(18px, 3vw, 30px);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+    overflow: hidden;
+    box-shadow: 10px 12px 25px rgba(72,40,63,.14);
+    transition: transform .35s ease;
+}
+
+.document-stage:hover .document-cover {
+    transform: translateY(-5px);
+}
+
+.document-cover > * {
+    position: relative;
+    z-index: 1;
+}
+
+.cover-top,
+.cover-bottom {
+    font-size: 8px;
+    line-height: 1.8;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.cover-bottom {
+    border-top: 1px solid var(--tan);
+    padding-top: 15px;
+}
+
+.document-title {
+    font-family: Georgia, serif;
+    font-size: clamp(25px, 3.5vw, 43px);
+    color: var(--eggplant);
+    letter-spacing: -1px;
+    line-height: 1.12;
+    margin: 10px 0;
+}
+
+.document-title em {
+    display: block;
+}
+
+.document-subtitle {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+
+/* ========================================
+   WRITTEN SKILLS — PHILOSOPHY COVER
+======================================== */
+
+.philosophy-cover::before {
+    content: "";
+    position: absolute;
+    width: 220px;
+    height: 170px;
+    border: 25px solid rgba(217,197,173,.45);
+    border-radius: 50%;
+    transform: rotate(-35deg);
+    top: 20%;
+    right: -100px;
+}
+
+.philosophy-cover::after {
+    content: "";
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    background: rgba(217,197,173,.22);
+    border-radius: 50%;
+    bottom: -65px;
+    left: -50px;
+}
+
+.cover-rule {
+    width: 45px;
+    height: 1px;
+    background: var(--eggplant);
+    margin: 20px 0;
+}
+
+
+/* ========================================
+   WRITTEN SKILLS — RESEARCH COVER
+======================================== */
+
+.research-cover {
+    text-align: center;
+}
+
+.research-cover .document-title {
+    font-size: clamp(20px, 2.8vw, 30px);
+}
+
+.geometry-art {
+    width: 100%;
+    max-width: 150px;
+    margin: 0 auto;
+    color: #b69a79;
+}
+
+.research-cover .cover-bottom {
+    font-size: 8px;
+}
+
+
+/* ========================================
+   PORTFOLIO — REFLECTION SECTION
+======================================== */
+
+.reflection {
+    background: var(--sand);
+    text-align: center;
+    padding: clamp(30px, 5vw, 55px);
+}
+
+.reflection h2 {
+    font-size: clamp(28px, 4vw, 43px);
+    line-height: 1.3;
+    letter-spacing: -1px;
+    margin: 18px 0;
+}
+
+.reflection p {
+    max-width: 620px;
+    margin: 15px auto 0;
+    font-size: 14px;
+}
+
+.reflection-symbol {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 35px;
+    color: var(--eggplant);
+    margin-top: 20px;
+}
+
+
+/* ========================================
+   PORTFOLIO — NEXT CATEGORY
+======================================== */
+
+.category-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    border-top: 1px solid var(--tan);
+    padding: 25px 0;
+}
+
+.category-navigation a {
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.category-navigation a:hover {
+    text-decoration: underline;
+}
+
+
+/* ========================================
+   PORTFOLIO — RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 800px) {
+
+    .project-row {
+        gap: 30px;
+    }
+
+    .document-stage {
+        padding: 25px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .portfolio-page .hero {
+        grid-template-columns: 1fr;
+        padding: 35px 0;
+        gap: 20px;
+    }
+
+    .category-symbol {
+        font-size: 85px;
+        letter-spacing: -5px;
+    }
+
+    .project-collection {
+        padding: 35px 0;
+    }
+
+    .project-row {
+        grid-template-columns: 1fr;
+        padding: 35px 0;
+        gap: 25px;
+    }
+
+    .project-row.reverse .project-media,
+    .project-row.reverse .project-copy {
+        order: initial;
+    }
+
+    .document-cover {
+        max-width: 230px;
+    }
+
+    .document-title {
+        font-size: 35px;
+    }
+
+    .research-cover .document-title {
+        font-size: 25px;
+    }
+
+    .project-copy h2 {
+        font-size: 30px;
+    }
+
+    .category-navigation {
+        justify-content: center;
+        text-align: center;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .document-cover {
+        transition: none;
+    }
+
+}
+
+/* ========================================
+   SOFT SKILLS — CONNECTION SYMBOL
+======================================== */
+
+.connection-art {
+    display: block;
+    width: 100%;
+    max-width: 165px;
+    margin: 0 auto 15px;
+    color: #b69a79;
+}
+
+
+/* ========================================
+   PORTFOLIO — PROJECT SPOTLIGHT
+   Reusable for future project pages
+======================================== */
+
+.project-spotlight {
+    background: var(--sand);
+    padding: clamp(25px, 4vw, 40px);
+    margin-top: 30px;
+}
+
+.project-spotlight h2 {
+    font-size: clamp(30px, 4vw, 45px);
+    line-height: 1.2;
+    letter-spacing: -1.5px;
+    margin: 15px 0;
+}
+
+.project-spotlight > p {
+    max-width: 650px;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.spotlight-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 25px;
+    border-top: 1px solid var(--tan);
+    padding-top: 25px;
+}
+
+.spotlight-item {
+    border-right: 1px solid var(--tan);
+    padding-right: 20px;
+}
+
+.spotlight-item:last-child {
+    border-right: none;
+    padding-right: 0;
+}
+
+.spotlight-item .eyebrow {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.spotlight-item p {
+    font-family: Georgia, serif;
+    color: var(--eggplant);
+    font-size: 20px;
+    line-height: 1.4;
+    margin: 0;
+}
+
+
+/* ========================================
+   PORTFOLIO — PRESENTATION PREVIEW
+======================================== */
+
+.presentation-stage {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--tan);
+    padding: clamp(20px, 4vw, 40px);
+    overflow: hidden;
+}
+
+.presentation-cover {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    background: var(--eggplant);
+    color: var(--cream);
+    padding: clamp(15px, 3vw, 30px);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 15px;
+    overflow: hidden;
+    box-shadow: 10px 12px 25px rgba(72,40,63,.15);
+    transition: transform .35s ease;
+}
+
+.presentation-stage:hover .presentation-cover {
+    transform: translateY(-5px);
+}
+
+.presentation-cover > * {
+    position: relative;
+    z-index: 1;
+}
+
+.presentation-top,
+.presentation-bottom {
+    font-size: 8px;
+    letter-spacing: 1.5px;
+    line-height: 1.6;
+    text-transform: uppercase;
+    color: var(--tan);
+}
+
+.presentation-title {
+    font-family: Georgia, serif;
+    font-size: clamp(25px, 4vw, 48px);
+    line-height: 1.05;
+    letter-spacing: -1px;
+    text-align: center;
+    color: var(--cream);
+}
+
+.presentation-title em {
+    display: block;
+}
+
+.presentation-bottom {
+    border-top: 1px solid rgba(217,197,173,.4);
+    padding-top: 12px;
+}
+
+
+/* ========================================
+   SOFT SKILLS — LANDSCAPE ARTWORK
+======================================== */
+
+.presentation-cover .landscape-art {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    color: var(--tan);
+    opacity: .25;
+    z-index: 0;
+    pointer-events: none;
+}
+
+
+/* ========================================
+   SOFT SKILLS — PROJECT CHARTER COVER
+======================================== */
+
+.charter-cover .document-title {
+    font-size: clamp(28px, 3.5vw, 40px);
+}
+
+.charter-checklist {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0;
+}
+
+.charter-checklist li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 10px;
+    border-bottom: 1px solid var(--tan);
+    padding: 8px 0;
+}
+
+.charter-checklist li::before {
+    content: "✓";
+    color: var(--eggplant);
+    font-size: 12px;
+}
+
+
+/* ========================================
+   SOFT SKILLS — RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 600px) {
+
+    .connection-art {
+        max-width: 115px;
+    }
+
+    .spotlight-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .spotlight-item {
+        border-right: none;
+        border-bottom: 1px solid var(--tan);
+        padding: 0 0 15px;
+    }
+
+    .spotlight-item:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+    }
+
+    .spotlight-item p {
+        font-size: 18px;
+    }
+
+    .presentation-stage {
+        padding: 20px;
+    }
+
+    .presentation-title {
+        font-size: clamp(24px, 7vw, 36px);
+    }
+
+    .charter-cover .document-title {
+        font-size: 30px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .presentation-cover {
+        transition: none;
+    }
+
+}
+
+/* ========================================
+   PORTFOLIO — DIGITAL PROJECTS
+======================================== */
+
+.code-art {
+    display: block;
+    width: 100%;
+    max-width: 165px;
+    margin: 0 auto 15px;
+    color: #b69a79;
+}
+
+.digital-project {
+    padding: 40px 0;
+    border-bottom: 1px solid var(--tan);
+}
+
+.digital-project-details {
+    display: grid;
+    grid-template-columns: 1.5fr .8fr;
+    align-items: start;
+    gap: clamp(30px, 6vw, 70px);
+    margin-top: 30px;
+}
+
+.digital-project-details > * {
+    min-width: 0;
+}
+
+.digital-project-details .project-skills {
+    margin-top: 0;
+    border-top: none;
+    padding-top: 0;
+}
+
+.digital-project-details .skill-list {
+    flex-direction: column;
+    border-top: 1px solid var(--tan);
+    padding-top: 15px;
+}
+
+
+/* ========================================
+   PORTFOLIO — BROWSER WINDOW PREVIEW
+   Reusable for web and programming projects
+======================================== */
+
+.browser-stage {
+    background: var(--sand);
+    padding: clamp(15px, 4vw, 45px);
+}
+
+.browser-stage.dark {
+    background: var(--eggplant);
+}
+
+.browser-window {
+    background: var(--paper);
+    border: 1px solid var(--tan);
+    border-radius: 9px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(72,40,63,.15);
+}
+
+.browser-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 15px;
+    background: var(--tan);
+}
+
+.browser-dots {
+    display: flex;
+    gap: 5px;
+    flex-shrink: 0;
+}
+
+.browser-dots span {
+    width: 7px;
+    height: 7px;
+    background: var(--brown);
+    opacity: .55;
+    border-radius: 50%;
+}
+
+.browser-address {
+    flex: 1;
+    min-width: 0;
+    background: var(--cream);
+    color: var(--brown);
+    padding: 5px 12px;
+    border-radius: 4px;
+    font-size: 10px;
+    text-align: center;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.browser-launch {
+    font-size: 17px;
+    line-height: 1;
+    color: var(--eggplant);
+}
+
+.browser-launch:hover {
+    opacity: .6;
+}
+
+.browser-content {
+    position: relative;
+    width: 100%;
+    height: clamp(300px, 45vw, 550px);
+    background: var(--paper);
+}
+
+.browser-content iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.browser-stage .media-caption {
+    margin-top: 18px;
+}
+
+.browser-stage.dark .media-caption {
+    color: var(--cream);
+}
+
+
+/* ========================================
+   PORTFOLIO — PROJECT FEATURES
+======================================== */
+
+.project-features {
+    margin-top: 25px;
+    border-top: 1px solid var(--tan);
+    padding-top: 20px;
+}
+
+.project-features .eyebrow {
+    display: block;
+    margin-bottom: 12px;
+}
+
+.feature-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 20px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.feature-list li {
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.feature-list li::before {
+    content: "✧";
+    color: var(--eggplant);
+    margin-right: 8px;
+}
+
+.preview-note {
+    font-size: 11px;
+    font-style: italic;
+    margin: 12px 0 0;
+    color: var(--brown);
+}
+
+
+/* ========================================
+   DIGITAL PROJECTS — RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 600px) {
+
+    .code-art {
+        max-width: 110px;
+    }
+
+    .digital-project {
+        padding: 30px 0;
+    }
+
+    .digital-project-details {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        margin-top: 25px;
+    }
+
+    .browser-stage {
+        padding: 12px;
+    }
+
+    .browser-toolbar {
+        gap: 8px;
+        padding: 10px;
+    }
+
+    .browser-address {
+        font-size: 9px;
+    }
+
+    .browser-content {
+        height: 350px;
+    }
+
+    .feature-list {
+        grid-template-columns: 1fr;
+    }
+
+    .digital-project-details .skill-list {
+        flex-direction: row;
+    }
+
+}
+
+/* ========================================
+   PROGRAMMING — CATEGORY SYMBOL
+======================================== */
+
+.programming-symbol {
+    font-family: Georgia, serif;
+    font-size: clamp(85px, 12vw, 150px);
+    line-height: 1.1;
+    color: #b69a79;
+    letter-spacing: -8px;
+    margin-bottom: 15px;
+}
+
+
+/* ========================================
+   PROGRAMMING — APPLICATION PREVIEWS
+======================================== */
+
+.programming-page .browser-content {
+    height: clamp(420px, 50vw, 650px);
+}
+
+
+/* ========================================
+   PORTFOLIO — EXPANDABLE SCREENSHOTS
+======================================== */
+
+.screenshot-details {
+    margin-top: 18px;
+    border-bottom: 1px solid var(--tan);
+}
+
+.screenshot-details summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    cursor: pointer;
+    list-style: none;
+    padding: 15px 0;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--eggplant);
+}
+
+.screenshot-details summary::-webkit-details-marker {
+    display: none;
+}
+
+.screenshot-details summary::after {
+    content: "+";
+    font-size: 20px;
+    font-weight: normal;
+}
+
+.screenshot-details[open] summary::after {
+    content: "−";
+}
+
+.screenshot-details summary:hover {
+    opacity: .7;
+}
+
+.screenshot-content {
+    background: var(--sand);
+    padding: clamp(15px, 3vw, 30px);
+    margin-bottom: 20px;
+}
+
+.screenshot-content img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--tan);
+}
+
+.screenshot-content p {
+    font-size: 11px;
+    font-style: italic;
+    margin: 12px 0 0;
+}
+
+
+/* ========================================
+   PROGRAMMING — SOURCE CODE LINKS
+======================================== */
+
+.programming-page .project-actions {
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.source-link {
+    font-family: monospace;
+    font-size: 12px;
+}
+
+
+/* ========================================
+   PROGRAMMING — RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 600px) {
+
+    .programming-symbol {
+        font-size: 85px;
+        letter-spacing: -5px;
+    }
+
+    .programming-page .browser-content {
+        height: 480px;
+    }
+
+    .programming-page .project-actions {
+        flex-direction: row;
+        align-items: center;
+    }
+
+}
+
+/* ========================================
+   DATABASE — CATEGORY SYMBOL
+======================================== */
+
+.database-art {
+    display: block;
+    width: 100%;
+    max-width: 165px;
+    margin: 0 auto 15px;
+    color: #b69a79;
+}
+
+
+/* ========================================
+   DATABASE — PROJECT INTRODUCTION
+======================================== */
+
+.data-project-heading {
+    margin-bottom: 30px;
+}
+
+.data-project-heading h2 {
+    font-size: clamp(30px, 4.5vw, 48px);
+    line-height: 1.15;
+    letter-spacing: -1.5px;
+    margin: 15px 0;
+}
+
+
+/* ========================================
+   DATABASE — ANALYTICS DASHBOARD
+======================================== */
+
+.data-dashboard {
+    background: var(--sand);
+    padding: clamp(25px, 5vw, 45px);
+    margin-bottom: 25px;
+}
+
+.data-dashboard.dark {
+    background: var(--eggplant);
+    color: var(--cream);
+}
+
+.data-dashboard.dark .eyebrow {
+    color: var(--tan);
+}
+
+.primary-stat {
+    padding: 20px 0 25px;
+}
+
+.primary-stat-value {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: clamp(34px, 6vw, 72px);
+    line-height: 1.15;
+    letter-spacing: -2px;
+    color: var(--eggplant);
+    font-variant-numeric: lining-nums tabular-nums;
+    overflow-wrap: anywhere;
+}
+
+.primary-stat-label {
+    display: block;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    border-top: 1px solid var(--tan);
+    padding-top: 25px;
+}
+
+.dashboard-stat {
+    border-right: 1px solid var(--tan);
+    padding-right: 15px;
+}
+
+.dashboard-stat:last-child {
+    border-right: none;
+    padding-right: 0;
+}
+
+.dashboard-value {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: clamp(24px, 4vw, 40px);
+    line-height: 1.2;
+    letter-spacing: -1px;
+    color: var(--eggplant);
+    margin-bottom: 10px;
+}
+
+.dashboard-label {
+    display: block;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.data-dashboard.dark .primary-stat-value,
+.data-dashboard.dark .dashboard-value {
+    color: var(--cream);
+}
+
+.data-dashboard.dark .dashboard-grid,
+.data-dashboard.dark .dashboard-stat {
+    border-color: rgba(217,197,173,.35);
+}
+
+.data-dashboard.dark .dashboard-label,
+.data-dashboard.dark .primary-stat-label {
+    color: var(--tan);
+}
+
+
+/* ========================================
+   DATABASE — REVENUE VISUALIZATION
+======================================== */
+
+.revenue-section {
+    margin-top: 30px;
+    padding-top: 25px;
+    border-top: 1px solid rgba(217,197,173,.35);
+}
+
+.revenue-chart {
+    display: grid;
+    grid-template-columns: 170px 1fr;
+    align-items: center;
+    gap: clamp(25px, 5vw, 50px);
+    margin-top: 25px;
+}
+
+.donut-chart {
+    position: relative;
+    width: 100%;
+    max-width: 170px;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: conic-gradient(
+        var(--tan) 0% 35.84%,
+        #806676 35.84% 100%
+    );
+    display: grid;
+    place-items: center;
+    margin: auto;
+}
+
+.donut-chart::before {
+    content: "";
+    position: absolute;
+    inset: 13%;
+    border-radius: 50%;
+    background: var(--eggplant);
+}
+
+.donut-center {
+    position: relative;
+    text-align: center;
+    z-index: 1;
+}
+
+.donut-center strong {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-weight: normal;
+    color: var(--cream);
+}
+
+.donut-center span {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: var(--tan);
+    text-transform: uppercase;
+}
+
+.revenue-legend {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-bottom: 1px solid rgba(217,197,173,.25);
+    padding-bottom: 15px;
+}
+
+.legend-swatch {
+    width: 10px;
+    height: 10px;
+    background: var(--tan);
+    flex-shrink: 0;
+}
+
+.legend-swatch.other {
+    background: #806676;
+}
+
+.legend-name {
+    font-size: 13px;
+}
+
+.legend-value {
+    margin-left: auto;
+    font-family: Georgia, serif;
+    font-size: 20px;
+}
+
+.chart-note {
+    font-size: 11px;
+    color: var(--tan);
+    font-style: italic;
+    margin: 20px 0 0;
+}
+
+
+/* ========================================
+   DATABASE — SPREADSHEET PREVIEW
+======================================== */
+
+.spreadsheet-content {
+    background: var(--paper);
+    overflow: auto;
+    max-height: 550px;
+}
+
+.spreadsheet-content img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.spreadsheet-preview {
+    margin: 0;
+}
+
+.spreadsheet-preview a {
+    display: block;
+}
+
+.spreadsheet-preview img {
+    transition: opacity .3s ease;
+}
+
+.spreadsheet-preview a:hover img {
+    opacity: .85;
+}
+
+.worksheet-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0;
+    background: var(--cream);
+    border-top: 1px solid var(--tan);
+}
+
+.worksheet-tab {
+    padding: 10px 18px;
+    font-size: 10px;
+    border-right: 1px solid var(--tan);
+}
+
+
+/* ========================================
+   DATABASE — FINAL COLLECTION STATEMENT
+======================================== */
+
+.collection-complete {
+    text-align: center;
+    padding: 65px 0;
+}
+
+.collection-complete h2 {
+    font-size: clamp(35px, 5vw, 58px);
+    line-height: 1.2;
+    letter-spacing: -2px;
+    margin: 20px 0;
+}
+
+.collection-complete p {
+    max-width: 580px;
+    margin: 15px auto 30px;
+}
+
+.completion-mark {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 40px;
+    color: var(--eggplant);
+    margin-bottom: 20px;
+}
+
+
+/* ========================================
+   DATABASE — RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 600px) {
+
+    .database-art {
+        max-width: 110px;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .dashboard-stat {
+        border-right: none;
+        border-bottom: 1px solid var(--tan);
+        padding: 0 0 15px;
+    }
+
+    .dashboard-stat:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+    }
+
+    .dashboard-value {
+        font-size: 32px;
+    }
+
+    .revenue-chart {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .donut-chart {
+        max-width: 150px;
+    }
+
+    .legend-value {
+        font-size: 18px;
+    }
+
+    .worksheet-tab {
+        font-size: 9px;
+        padding: 8px 12px;
+    }
+
+    .spreadsheet-content {
+        max-height: 400px;
+    }
+
+    .collection-complete {
+        padding: 45px 0;
+    }
+
+}
